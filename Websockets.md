@@ -1,0 +1,1 @@
+Available as of version 0.41 websockets add another level to what you can do with Channel Points Handler
