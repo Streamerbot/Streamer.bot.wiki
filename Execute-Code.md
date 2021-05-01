@@ -32,3 +32,6 @@ public void Dispose()
     // place your dispose code here
 }
 ```
+You will be able to make calls to internal ChannelPointsHandler methods using a special `CPH` class, and all the methods available for use are [here](https://github.com/nate1280/ChannelPointHandler/wiki/Execute-Code--%7C-Available-Methods)
+
+I have also provided a sample for [roll dice](https://github.com/nate1280/ChannelPointHandler/wiki/Execute-Code-%7C-Example-%7C-Roll-Dice).
