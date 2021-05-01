@@ -57,6 +57,9 @@ Listening on port 4242, you can send a UDP packet to execute an action you have 
   "action": {
     "id": "id (optional)",
     "name": "name (optional)",
+  },
+  "args": {
+    "value": "value",
   }
 }
 ```
