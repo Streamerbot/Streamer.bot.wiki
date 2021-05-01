@@ -43,7 +43,7 @@ See [Execute Code](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute
 See [Websocket Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server) for full details and usage of this new capability
 
 ## Websocket Client
-See Websocket Client for full details and usage of this new capability
+See [Websocket Client](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients) for full details and usage of this new capability
 
 ## UDP Listener
 Listening on port 4242, you can send a UDP packet to execute an action you have available.
