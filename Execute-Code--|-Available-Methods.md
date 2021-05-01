@@ -104,11 +104,11 @@ void UnsetUser(string userName, bool persisted = true);
 ```
 
 ```csharp
-void WebsocketConnect(int connection = 0)
-void WebsocketDisconnect(int connection = 0)
-bool WebsocketIsConnected(int connection = 0)
-void WebsocketSend(string data, int connection = 0)
-void WebsocketSend(byte[] data, int connection = 0)
-void WebsocketBroadcastString(string data)
-void WebsocketBroadcastJson(string data)
+void WebsocketConnect(int connection = 0);
+void WebsocketDisconnect(int connection = 0);
+bool WebsocketIsConnected(int connection = 0);
+void WebsocketSend(string data, int connection = 0);
+void WebsocketSend(byte[] data, int connection = 0);
+void WebsocketBroadcastString(string data);
+void WebsocketBroadcastJson(string data);
 ```
