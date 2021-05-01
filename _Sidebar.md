@@ -1,21 +1,34 @@
-## [Home](https://github.com/nate1280/ChannelPointHandler/wiki/)
-## Changelogs
+### [Home](https://github.com/nate1280/ChannelPointHandler/wiki/)
+### Changelogs
 * [Version 0.41](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.41) (**current**)
 * [Version 0.40](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.40)
 * [Version 0.39](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.39)
 * [Version 0.38](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.38)
 * [Archives](https://github.com/nate1280/ChannelPointHandler/wiki/Changelog-Archives)
-## [Sub-Actions](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions)
+### [Sub-Actions](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions)
 * [Main](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#main)
 * [File](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#file)
 * [Logic](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#logic)
 * [OBS](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#obs)
 * [Twitch](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#twitch)
-## Channel Point Rewards
-## Commands
-## Speech To Text
-## Websockets
+### Channel Point Rewards
+### Commands
+### Speech To Text
+* Commands
+* Settings
+* Log
+### Websockets
 * Server
 * Clients
-## OBS
-## Settings
+### OBS
+### Settings
+* General
+* Twitch Accounts
+* Groups
+* Events
+* File Watcher
+* Timed Actions
+* Pyramids
+* Quotes
+* Sub Counter
+### About
