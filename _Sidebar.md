@@ -21,7 +21,7 @@
 * [Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server)
 * [Clients](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients)
 ### [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/OBS)
-### Settings
+### [Settings](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings)
 * General
 * Twitch Accounts
 * Groups
@@ -31,4 +31,4 @@
 * Pyramids
 * Quotes
 * Sub Counter
-### About
+### [About](https://github.com/nate1280/ChannelPointsHandler/wiki/About)
