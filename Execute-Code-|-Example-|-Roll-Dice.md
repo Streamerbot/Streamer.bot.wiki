@@ -11,16 +11,6 @@ using Newtonsoft.Json.Linq;
 
 public class CPHInline
 {
-	public void Init()
-	{
-		CPH.LogInfo("RollDice Init");
-	}
-
-	public void Dispose()
-	{
-		CPH.LogInfo("RollDice Dispose");
-	}
-
     public bool Execute()
     {
         var msg = args["rawInput"].ToString();
