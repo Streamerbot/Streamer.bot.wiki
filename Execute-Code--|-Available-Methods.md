@@ -10,7 +10,7 @@ string EscapeString(string text);
 ```
 
 ```csharp
-void SetArgument(string variableName, object value);
+void SetArgument(string variableName, object value); // set an argument to be used in subsequent sub-actions
 EventSource GetSource();
 EventType GetEventType();
 ```
