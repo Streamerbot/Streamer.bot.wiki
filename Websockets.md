@@ -1,1 +1,1 @@
-Available as of [Version 0.41](https://github.com/nate1280/ChannelPointsHandler/wiki/Version-0.41) websockets add another level to what you can do with Channel Points Handler
+Available as of [0.41](https://github.com/nate1280/ChannelPointsHandler/wiki/Version-0.41) websockets add another level to what you can do with Channel Points Handler
