@@ -17,7 +17,7 @@
 * Commands
 * Settings
 * Log
-### Websockets
+### [Websockets](https://github.com/nate1280/ChannelPointsHandler/wiki/Websockets)
 * [Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server)
 * [Clients](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients)
 ### [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/OBS)
