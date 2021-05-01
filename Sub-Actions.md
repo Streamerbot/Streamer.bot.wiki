@@ -1,6 +1,6 @@
 # Main
-* Action
-* [Execute C# Code](https://github.com/nate1280/ChannelPointHandler/wiki/Execute-Code)
+* [Action](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action-%7C-Action)
+* [Execute C# Code](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Action-%7C-Execute-Code)
 * Get Quote
 * Perform Command
 * Set Command State
