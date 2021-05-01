@@ -45,8 +45,8 @@ void UpdateRewardCost(string rewardId, int cost, bool additive = false);
 ```
 
 ```csharp
-string TwitchRedemptionFulfill(string rewardId, string redemptionId)
-string TwitchRedemptionCancel(string rewardId, string redemptionId)
+string TwitchRedemptionFulfill(string rewardId, string redemptionId);
+string TwitchRedemptionCancel(string rewardId, string redemptionId);
 ```
 
 ```csharp
