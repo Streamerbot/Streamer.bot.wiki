@@ -37,7 +37,7 @@ As this uses the built in Windows Speech Recognition engine, be sure you have tr
 You can also change which input device is used for speech recognition.
 
 ## Execute Code
-See Execute code for full details and usage of this new SubAction
+See [Execute Code](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code) for full details and usage of this new sub-action
 
 ## Websocket Server
 See Websocket Server for full details and usage of this new capability
