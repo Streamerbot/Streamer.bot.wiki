@@ -25,7 +25,7 @@ void TimeoutUser(string userName, int duration);
 bool RunAction(string actionName);
 ```
 
-```chsharp
+```csharp
 void LogInfo(string logLine);
 void LogWarn(string logLine);
 void LogDebug(string logLine);
