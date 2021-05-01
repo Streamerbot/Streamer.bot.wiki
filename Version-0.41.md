@@ -8,7 +8,7 @@ Jump to [New Features](#new-features)
 * Fix OBS raw sub-action
 * Add duration and days left to community goal contribution arguments (`%duration%`, `%daysLeft%`)
 * Add decimal value of percentage to hype train events and community goals (`%percentDecimal%`)
-* Add ability to change the volume level of playback, both an app level and within the `Play Sound`, and `Play Sound from Folder` sub-actions
+* Add ability to change the volume level of playback, both at app level and in the `Play Sound`, and `Play Sound from Folder` sub-actions
 * Improvements to Twitch libraries (chat client and pub sub, how messages are handled)
 * Improvements to OBS library, using new parsing code, seeing much lower CPU usage
 * Change OBS Stop Streaming sub-action to OBS Streaming action to be able to Start/Stop streaming
