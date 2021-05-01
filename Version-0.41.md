@@ -40,7 +40,7 @@ You can also change which input device is used for speech recognition.
 See [Execute Code](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code) for full details and usage of this new sub-action
 
 ## Websocket Server
-See Websocket Server for full details and usage of this new capability
+See [Websocket Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server) for full details and usage of this new capability
 
 ## Websocket Client
 See Websocket Client for full details and usage of this new capability
