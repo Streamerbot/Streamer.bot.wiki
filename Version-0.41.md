@@ -51,13 +51,15 @@ See [Websocket Client](https://github.com/nate1280/ChannelPointsHandler/wiki/Web
 ## UDP Listener
 Listening on port 4242, you can send a UDP packet to execute an action you have available.
 
-`
+```json
 {
   "request": "DoAction",
-  "actionId": "guid id",
-  "actionName": "name of action"
+  "action": {
+    "id": "id (optional)",
+    "name": "name (optional)",
+  }
 }
-`
+```
 
 ***
 See past changelogs
