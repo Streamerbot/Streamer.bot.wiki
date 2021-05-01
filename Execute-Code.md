@@ -16,7 +16,7 @@ public class CPHInline
 ```
 For every execute code sub-action, this is the minimum that must be present for it to function.
 
-You can also have an `Init` and a `Dispose` method that will be called when your code is first compiled, and when it is destroyed, so if you need to do any initialization steps, or cleanup steps, you'll be able to, **THESE TWO METHODS ARE OPTIONAL**.
+You can also have an `Init()` and a `Dispose()` method that will be called when your code is first compiled, and when it is destroyed, so if you need to do any initialization steps, or cleanup steps, you'll be able to, **THESE TWO METHODS ARE OPTIONAL**.
 
 You will want to add the following for init:
 ```csharp
