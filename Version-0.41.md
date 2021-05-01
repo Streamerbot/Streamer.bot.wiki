@@ -63,3 +63,19 @@ Using a port of your choice, you can send a UDP packet to execute an action you 
   }
 }
 ```
+If you are looking to add the ability to send a UDP packet within a program you are writing the following code is all that is needed to broadcast:
+```csharp
+public async Task SendUdpPacket(string udpMessage)
+{
+    var ipEndPoint = new IPEndPoint(IPAddress.Broadcast, Port);
+
+    using (var udpClient = new UdpClient { EnableBroadcast = true })
+    {
+        var udpMessage = DynamicText.Parse(Payload, optional);
+
+        var udpPayload = Encoding.UTF8.GetBytes(udpMessage);
+
+        await udpClient.SendAsync(udpPayload, udpPayload.Length, ipEndPoint);
+    }
+}
+```
