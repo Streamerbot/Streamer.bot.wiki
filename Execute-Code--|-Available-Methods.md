@@ -3,7 +3,7 @@ Below are all the methods that can be accessed via the `CPH` object that is is a
 
 ```csharp
 int Between(int min, int max);
-double NextDouble();
+double NextDouble(); // get a random value between 0f and 1f
 void Wait(int milliseconds);
 string UrlEncode(string text);
 string EscapeString(string text);
