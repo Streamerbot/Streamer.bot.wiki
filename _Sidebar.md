@@ -5,9 +5,9 @@
 * [Version 0.39](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.39)
 * [Version 0.38](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.38)
 * [Archives](https://github.com/nate1280/ChannelPointHandler/wiki/Changelog-Archives)
-## Sub-Actions
-### Main
-### File
-### Logic
-### OBS
-### Twitch
+## [Sub-Actions](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions)
+* [Main](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#main)
+* [File](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#file)
+* [Logic](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#logic)
+* [OBS](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#obs)
+* [Twitch](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#twitch)
