@@ -11,3 +11,11 @@
 * [Logic](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#logic)
 * [OBS](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#obs)
 * [Twitch](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#twitch)
+## Channel Point Rewards
+## Commands
+## Speech To Text
+## Websockets
+* Server
+* Clients
+## OBS
+## Settings
