@@ -9,6 +9,7 @@
 * [Version 0.35](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.35)
 * [Version 0.33](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.33)
 * [Version 0.32](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.32)
+* [Version 0.31](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.31)
 ## Sub-Actions
 ### Main
 * 
