@@ -12,7 +12,7 @@
 * [OBS](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#obs)
 * [Twitch](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#twitch)
 ### Channel Point Rewards
-### Commands
+### [Commands](https://github.com/nate1280/ChannelPointsHandler/wiki/Commands)
 ### [Speech To Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text)
 * Commands
 * Settings
