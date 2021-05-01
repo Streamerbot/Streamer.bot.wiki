@@ -18,7 +18,7 @@
 * Settings
 * Log
 ### Websockets
-* Server
+* [Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server)
 * Clients
 ### OBS
 ### Settings
