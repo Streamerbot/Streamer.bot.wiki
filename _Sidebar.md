@@ -20,7 +20,7 @@
 ### Websockets
 * [Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server)
 * [Clients](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients)
-### OBS
+### [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/OBS)
 ### Settings
 * General
 * Twitch Accounts
