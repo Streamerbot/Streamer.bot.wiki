@@ -29,7 +29,7 @@ Jump to [New Features](#new-features)
 ***
 # New Features
 
-## [Speech to Text[(https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text)
+## [Speech to Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text)
 I've included basic Speech to text support within CPH, you can setup commands, which are specific words of phrases that can be detected, or you can use dictation for just talking and setup actions against words that may occur.
 
 As this uses the built in Windows Speech Recognition engine, be sure you have trained this within Windows to get better results.
