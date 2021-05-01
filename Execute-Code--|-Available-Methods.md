@@ -10,8 +10,8 @@ string EscapeString(string text);
 ```
 
 ```csharp
-void SetArgument(string variableName, object value)
-string GetOrigin()
+void SetArgument(string variableName, object value);
+string GetOrigin();
 ```
 
 ```csharp
