@@ -7,9 +7,21 @@
 * [Archives](https://github.com/nate1280/ChannelPointHandler/wiki/Changelog-Archives)
 ## Sub-Actions
 ### Main
-* 
+* Action
+* Execute C# Code
+* Get Quote
+* Perform Command
+* Set Command State
+* Set Timer State
+* UDP Broadcast
+### File
+* Read Random Line from File
+* Write to File
 ### Logic
+* Global (Get)
+* Global (Set)
 * if
+* Set Argument
 ### OBS
 * Streaming
 * Recording
