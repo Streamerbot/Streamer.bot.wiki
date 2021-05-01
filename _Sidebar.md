@@ -6,3 +6,8 @@
 * [Version 0.38](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.38)
 * [Archives](https://github.com/nate1280/ChannelPointHandler/wiki/Changelog-Archives)
 ## Sub-Actions
+### Main
+### File
+### Logic
+### OBS
+### Twitch
