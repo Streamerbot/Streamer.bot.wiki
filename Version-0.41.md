@@ -3,6 +3,7 @@
 Jump to [New Features](#new-features)
 
 * Misc fixes/tweaks
+* Auto-backup settings on startup
 * Fix Twitch authentication issues, it now forgets authentication, so you can re-auth to Twitch
 * Fix OBS raw sub-action
 * Add duration and days left to community goal contribution arguments (`%duration%`, `%daysLeft%`)
@@ -28,6 +29,8 @@ Jump to [New Features](#new-features)
 
 ***
 # New Features
+## Auto Backup
+Anytime CPH starts, it will now backup your configuration files before anything else is done, and place them in a time stamped backup zip, within a backup folder.
 
 ## [Speech to Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text)
 I've included basic Speech to text support within CPH, you can setup commands, which are specific words of phrases that can be detected, or you can use dictation for just talking and setup actions against words that may occur.
