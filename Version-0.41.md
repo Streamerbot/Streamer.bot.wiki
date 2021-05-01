@@ -49,7 +49,7 @@ See [Websocket Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Web
 See [Websocket Client](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients) for full details and usage of this new capability
 
 ## UDP Listener
-Listening on port 4242, you can send a UDP packet to execute an action you have available.
+Using a port of your choice, you can send a UDP packet to execute an action you have available.  The settings for this are available through the `Websockets` tab.
 
 ```json
 {
