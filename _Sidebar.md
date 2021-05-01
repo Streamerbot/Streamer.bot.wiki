@@ -13,7 +13,7 @@
 * [Twitch](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#twitch)
 ### Channel Point Rewards
 ### Commands
-### Speech To Text
+### [Speech To Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text)
 * Commands
 * Settings
 * Log
