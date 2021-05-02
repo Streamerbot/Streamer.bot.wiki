@@ -21,7 +21,8 @@ public class CPHInline
 
         CPH.SendMessage(msg);
 
-        var json = JObject.Parse(msg); // parse it to a json object if it was expected json
+        // parse it to a json object if it was expected json
+        var json = JObject.Parse(msg); 
 
         return true;
     }
