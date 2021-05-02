@@ -9,3 +9,15 @@ Shows you a small description of the sub-action you have selected
 
 > ### Queues
 You will want to setup queues that your actions run through to keep them either separated, or to block each other (for instance, when some actions might interact with common elements in OBS).
+***
+# Sub Action List
+This list will show you the current sub-actions and groups that are configured for the selected action.
+
+Here you can:
+* `Add`, `Edit`, `Duplicate`, `Delete` a sub-action
+* Add a `Delay` for an action, either `Before` or `After` it executes (in milliseconds, 1000ms = 1 second)
+* `Move` or `Remove` from a group
+* `Add`, `Delete`, `Rename` a group
+* Set a group to `Random` while will only execute a single, random sub-action from within the group.
+* Change the order of sub-actions
+* Delete all sub-actions
