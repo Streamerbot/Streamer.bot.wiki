@@ -15,9 +15,9 @@
 ### Channel Point Rewards
 ### [Commands](https://github.com/nate1280/ChannelPointsHandler/wiki/Commands)
 ### [Speech To Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text)
-* Commands
-* Settings
-* Log
+* [Commands](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text#commands)
+* [Settings](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text#settings)
+* [Log](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text#log)
 ### [Websockets](https://github.com/nate1280/ChannelPointsHandler/wiki/Websockets)
 * [Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server)
 * [Clients](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients)
