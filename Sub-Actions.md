@@ -15,8 +15,34 @@
 * if
 * Set Argument
 # OBS
-* Streaming
-* Recording
+* Flip Source
 * Get Current Scene
+* Hide Group's Sources
+* Hide Source's Filters
+* Raw
+* Recording
+* Rotate Source
+* Set Active Scene
+* Set Browser Source URL
+* Set GDI Text
+* Set Random Group Source Visible
+* Set Source Audio Tracks (**PENDING UPDATE FOR obs-websocket**)
+* Set Source Filter State
+* Set Source Mute State
+* Set Source Visibility
+* Set State of a Random Filter
+* Streaming
+# Rewards
+* Configure Reward
+* Set Cost
+* Set Enabled State
+* Set Paused State
+# Sounds
+* Play Sound
+* Play Sound from Folder
 # Twitch
-* Send Message
+* Get Follow Age Info for Target
+* Get User Info for Target
+* Send Message to Channel
+* Timeout User
+* Update Redemption Status
