@@ -21,7 +21,7 @@ Jump to [New Features](#new-features)
 * Add new sub-action to set a channel redemption to cancelled (refund points), or fulfilled
 * Update data in events surrounding channel redemptions
 * Add Speech to Text capabilities
-* Add Execute Code feature for inline C# coed compilation
+* Add Execute Code feature for inline C# code compilation
 * Twitch whispers have been wired up and enabled for execute code only at the moment
 * Add Websocket Server
 * Add Websocket Client support
