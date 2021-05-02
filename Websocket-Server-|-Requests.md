@@ -5,8 +5,7 @@ Requests can be made to the server, in JSON format, the basic format for a reque
   "id": "<id>"
 }
 ```
-## Get Actions
-
+## Get Actions (0.41)
 This request will get you a list of all the actions you currently have.
 
 Response:
@@ -23,7 +22,7 @@ Response:
   "status": "ok"
 }
 ```
-## DoAction
+## DoAction (0.41)
 This request will trigger an action that you provide
 ```json
 {
