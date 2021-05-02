@@ -17,7 +17,7 @@ public class CPHInline
 {
     public bool Execute()
     {
-        var msg = args["message"].ToString;
+        var msg = args["message"].ToString();
 
         CPH.SendMessage(msg);
 
