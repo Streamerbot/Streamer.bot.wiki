@@ -1,1 +1,52 @@
-Websocket Server
+By going to the `Websockets` tab, and then the `Server` tab, you can change what `IP`, `Port` and the `endpoint` the server will listen on, as well as toggle it to auto start on application launch.
+
+Next to this you can select which event will be broadcast.
+
+**Note** This is a work in progress document, and will be updated over time
+
+## Requests
+See the [Websocket Server | Requests](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Requests) for more details
+
+* [GetActions](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Requests#getactions)
+* [DoAction](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Requests#doaction)
+
+## Events Emitted
+See the [Websocket Server | Events](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Events) for more details
+
+* TwitchFollow
+* TwitchCheer
+* TwitchSub
+* TwitchReSub
+* TwitchGiftSub
+* TwitchGiftBomb
+* TwitchRaid
+* TwitchHypeTrainStart
+* TwitchHypeTrainUpdate
+* TwitchHypeTrainLevelUp
+* TwitchHypeTrainEnd
+* TwitchRewardRedemption
+* TwitchRewardCreated
+* TwitchRewardUpdated
+* TwitchRewardDeleted
+* TwitchCommunityGoalContribution
+* TwitchCommunityGoalEnded
+* TwitchStreamUpdate
+* TwitchWhisper
+* TwitchFirstWord
+* TwitchSubCounterRollover
+* TwitchBroadcastUpdate
+* TwitchStreamUpdateGameOnConnect
+* CommandMessage
+* CommandWhisper
+* SpeechToTextDictation
+* SpeechToTextCommand
+* FileWatcherChanged
+* FileWatcherCreated
+* FileWatcherDeleted
+* QuoteAdded
+* QuoteShow
+* TimedAction
+* PyramidSuccess
+* Custom
+* RawAction
+* RawSubAction
