@@ -11,6 +11,7 @@ The `Message` event is the main one you're going to want to assign an action to.
 > Example: **DO NOT ACTUALLY USE THIS, IT WILL SPAM YOUR CHAT IF IT IS AN ACTIVE CLIENT**
 ```csharp
 using System;
+using Newtonsoft.Json.Linq;
 
 public class CPHInline
 {
@@ -19,6 +20,8 @@ public class CPHInline
         var msg = args["message"].ToString;
 
         CPH.SendMessage(msg);
+
+        var json = JObject.Parse(msg); // parse it to a json object if it was expected json
 
         return true;
     }
