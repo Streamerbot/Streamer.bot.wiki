@@ -113,3 +113,7 @@ void WebsocketSend(byte[] data, int connection = 0);
 void WebsocketBroadcastString(string data); // send a custom event over the websocket server
 void WebsocketBroadcastJson(string data); // send a custom event over the websocket server
 ```
+
+```csharp
+void AddToCredits(string section, string value, bool json = true)
+```
