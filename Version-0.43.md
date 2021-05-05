@@ -25,7 +25,7 @@ public bool MethodName()
 ```
 
 ## KnownBots Group
-If you create a group call `KnownBots`, and add users to this group, they will be excluded from the `%raiderNames%` variable that gets added during raids; this will likely be expanded upon for further usages.
+If you create a group called `KnownBots`, and add users to this group, they will be excluded from the `%raiderNames%` variable that gets added during raids; this will likely be expanded upon for further usages.
 
 ## Credits
 The script from SLCB has finally been brought over into CPH. It can be configured to include only certain events and information, and the resulting information can be retrieved by using a command on the websocket server.
