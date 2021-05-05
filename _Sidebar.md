@@ -9,6 +9,7 @@
 ### [Actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Actions)
 ### [Sub-Actions](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions)
 * [Main](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#main)
+* [C#](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#c#)
 * [File](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#file)
 * [Logic](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#logic)
 * [OBS](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions#obs)
