@@ -4,6 +4,7 @@ Jump to [New Features](#new-features)
 
 * Execue code window is now resizeable
 * Fix audio selection issues
+* Add a simple online version check, uses a file in this repo to get the current version
 * Add new sub-action Execute C# Method
 * Fix websocket client auto-reconnect
 * Ability to have a [KnownBots Group](https://github.com/nate1280/ChannelPointsHandler/wiki/Version-0.43#known-bots)
