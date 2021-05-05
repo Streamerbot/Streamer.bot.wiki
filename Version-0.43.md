@@ -9,7 +9,7 @@ Jump to [New Features](#new-features)
 * Ability to have a [KnownBots Group](https://github.com/nate1280/ChannelPointsHandler/wiki/Version-0.43#known-bots)
 * New feature: [Credits](https://github.com/nate1280/ChannelPointsHandler/wiki/Version-0.43#credits)
 
-**NOTE** This version will request new permissions, specifically reading editors on your channel, this is for the Credits feature
+**NOTE** This version will request a new permission, specifically reading editors on your channel, this is for the Credits feature
 
 ***
 # New Features
