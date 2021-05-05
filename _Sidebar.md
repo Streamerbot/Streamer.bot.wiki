@@ -5,7 +5,6 @@
 * [Version 0.41](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.41)
 * [Version 0.40](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.40)
 * [Version 0.39](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.39)
-* [Version 0.38](https://github.com/nate1280/ChannelPointHandler/wiki/Version-0.38)
 * [Archives](https://github.com/nate1280/ChannelPointHandler/wiki/Changelog-Archives)
 ### [Actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Actions)
 ### [Sub-Actions](https://github.com/nate1280/ChannelPointHandler/wiki/Sub-Actions)
