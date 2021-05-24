@@ -7,10 +7,10 @@ Next to this you can select which event will be broadcast.
 **Note** This is a work in progress document, and will be updated over time
 
 ## Requests
-See the [Websocket Server | Requests](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Requests) for more details
+See the [Websocket Server - Requests](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Requests) for more details
 
-* [GetActions](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Requests#getactions)
-* [DoAction](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Requests#doaction)
+* [GetActions](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Requests#getactions)
+* [DoAction](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Requests#doaction)
 
 ## Events Emitted
 See the [Websocket Server | Events](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Events) for more details
