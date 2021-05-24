@@ -13,7 +13,7 @@ See the [Websocket Server - Requests](https://github.com/nate1280/ChannelPointsH
 * [DoAction](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Requests#doaction)
 
 ## Events Emitted
-See the [Websocket Server | Events](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server-%7C-Events) for more details
+See the [Websocket Server - Events](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Events) for more details
 
 * TwitchFollow
 * TwitchCheer
