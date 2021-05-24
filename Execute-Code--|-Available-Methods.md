@@ -43,6 +43,7 @@ void EnableReward(string rewardId);
 void PauseReward(string rewardId);
 void UnPauseReward(string rewardId);
 void UpdateRewardCost(string rewardId, int cost, bool additive = false);
+void UpdateRewardCooldown(string rewardId, int cooldown, bool additive = false);
 ```
 
 ```csharp
