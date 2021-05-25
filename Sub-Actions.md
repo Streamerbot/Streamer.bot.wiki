@@ -23,7 +23,7 @@
 * Hide Source's Filters
 * Raw
 * Recording
-* Rotate Source
+* [Rotate Source](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Rotate-Source)
 * [Set Active Scene ](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
 * Set GDI Text
