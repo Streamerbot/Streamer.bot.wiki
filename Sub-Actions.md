@@ -18,7 +18,7 @@
 * Set Argument
 # OBS
 * [Flip Source](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Flip-Source)
-* Get Current Scene
+* [Get Current Scene](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Get-Current-Scene)
 * Hide Group's Sources
 * Hide Source's Filters
 * Raw
