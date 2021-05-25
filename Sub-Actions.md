@@ -31,7 +31,7 @@
 * Set Source Audio Tracks (**PENDING UPDATE FOR obs-websocket**)
 * Set Source Filter State
 * Set Source Mute State
-* Set Source Visibility
+* [Set Source Visibility](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Source-Visibility)
 * Set State of a Random Filter
 * Streaming
 # Rewards
