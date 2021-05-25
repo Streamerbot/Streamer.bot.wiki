@@ -4,7 +4,7 @@ Change the scene being actively broadcast to the named scene
 
 > Connection
 
-Any OBS connections you have configured in the [OBS] tab will be listed to choose from
+Any OBS connections you have configured in the [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/OBS) tab will be listed to choose from
 
 > Scene
 
