@@ -22,7 +22,7 @@
 * Hide Group's Sources
 * Hide Source's Filters
 * Raw
-* Recording
+* [Recording](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Recording)
 * [Rotate Source](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Rotate-Source)
 * [Set Active Scene ](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
