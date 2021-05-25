@@ -1,6 +1,6 @@
 Change the scene being actively broadcast to the named scene
 
-![Set Active Scene](https://user-images.githubusercontent.com/83528540/119567526-57304700-bda4-11eb-83ba-822160012b82.png)
+![Set Active Scene](https://user-images.githubusercontent.com/83528540/119567879-c1e18280-bda4-11eb-9d9c-cd9960b83cd6.png)
 
 > Connection
 
