@@ -17,7 +17,7 @@
 * if
 * Set Argument
 # OBS
-* Flip Source
+* [Flip Source](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Flip-Source)
 * Get Current Scene
 * Hide Group's Sources
 * Hide Source's Filters
