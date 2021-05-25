@@ -24,7 +24,7 @@
 * Raw
 * Recording
 * Rotate Source
-* Set Active Scene
+* [Set Active Scene ](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
 * Set GDI Text
 * Set Random Group Source Visible
