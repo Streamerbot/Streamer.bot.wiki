@@ -27,7 +27,7 @@
 ### [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/OBS)
 ### [Settings](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings)
 * [General](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---General)
-* Twitch Accounts
+* [Twitch Accounts](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---Twitch-Accounts)
 * Groups
 * Events
 * File Watcher
