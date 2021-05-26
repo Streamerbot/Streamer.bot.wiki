@@ -26,7 +26,7 @@
 * [Clients](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients)
 ### [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/OBS)
 ### [Settings](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings)
-* General
+* [General](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---General)
 * Twitch Accounts
 * Groups
 * Events
