@@ -26,7 +26,7 @@
 * [Rotate Source](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Rotate-Source)
 * [Set Active Scene ](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
-* Set GDI Text
+* [Set GDI Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-GDI-Text)
 * Set Random Group Source Visible
 * Set Source Audio Tracks (**PENDING UPDATE FOR obs-websocket**)
 * Set Source Filter State
