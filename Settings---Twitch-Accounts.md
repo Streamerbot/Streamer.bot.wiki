@@ -13,3 +13,9 @@ Press `Connect to Twitch` to automatically obtain a token
 ## Bot Account
 
 By default any [sub-actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#main) will be sent through the Broadcaster account. If you want a secondary account to send these actions / messages it can be defined here in the same way
+
+***
+
+## Refresh Categories
+
+Use this to pull a current list of available Twitch categories. These can be used as variables in [sub-actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#main) for example to change scene if category is changed to a specific game
