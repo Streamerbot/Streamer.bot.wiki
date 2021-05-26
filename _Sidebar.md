@@ -28,7 +28,7 @@
 ### [Settings](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings)
 * [General](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---General)
 * [Twitch Accounts](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---Twitch-Accounts)
-* Groups
+* [Groups](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---Groups)
 * Events
 * File Watcher
 * Timed Actions
