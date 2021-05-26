@@ -32,7 +32,7 @@
 * Events
 * File Watcher
 * Timed Actions
-* Pyramids
+* [Pyramids](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---Pyramids)
 * Quotes
 * Sub Counter
 ### [About](https://github.com/nate1280/ChannelPointsHandler/wiki/About)
