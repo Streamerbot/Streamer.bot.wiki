@@ -4,7 +4,7 @@
 * [Perform Command](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Perform-Command)
 * [Set Command State](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Command-State)
 * [Set Timer State](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Timer-State)
-* UDP Broadcast
+* [UDP Broadcast](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---UDP-Broadcast)
 # C#
 * [Execute C# Code](https://github.com/nate1280/ChannelPointHandler/wiki/Execute-Code)
 * [Execute C# Method](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Method)
