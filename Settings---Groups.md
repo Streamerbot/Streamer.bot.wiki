@@ -1,7 +1,7 @@
 ![Groups Settings](https://user-images.githubusercontent.com/83528540/119617669-f7fd2180-bdf9-11eb-9908-bdb8aafcf70c.png)
 
 Chat users can be added to groups that are defined here.
-Groups can be used to define permissions for [Actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Actions) or in the [Credits] function
+Groups can be used to define permissions for [Actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Actions) or in the [Credits](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---Credits) function
 
 ***
 
