@@ -15,7 +15,7 @@
 * [Logic](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#logic)
 * [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#obs)
 * [Twitch](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#twitch)
-### Channel Point Rewards
+### [Channel Point Rewards](https://github.com/nate1280/ChannelPointsHandler/wiki/Channel-Point-Rewards)
 ### [Commands](https://github.com/nate1280/ChannelPointsHandler/wiki/Commands)
 ### [Speech To Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text)
 * [Commands](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text#commands)
