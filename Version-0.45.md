@@ -12,7 +12,6 @@ Jump to [New Features](#new-features)
 * Fix/update import/export to properly handle Execute C# Code/Method actions
 * Fix editing reward, certain values were not cleared
 * Add new HTTP Listener
-
 * Overhaul of certain thread related specifics, tldr; speedier, improvements all around
 * Rewrote Twitch API handling
 * Fix OBS Set Browser Source, invalid URLs would crash, taking down the queue they were running from
@@ -29,6 +28,9 @@ There is a new method that can be used:
 bool ExecuteMethod(string executeCode, string methodName);
 ```
 Can be used to execute a method from another C# code action
+
+## Credits
+Added a new test credits method, can be called from the Websocket server, or from the HTTP listener
 
 ## HTTP Listener
 Added a new network service, HTTP listener.  This will allow you to make HTTP calls to get certain data, and also to run actions.
