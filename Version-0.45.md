@@ -22,7 +22,7 @@ Jump to [New Features](#new-features)
 
 ***
 # New Features
-** Execute C# Code
+**Execute C# Code
 There is a new method that can be used:
 ```csharp
 bool ExecuteMethod(string executeCode, string methodName);
