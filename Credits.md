@@ -77,6 +77,15 @@ socket.onopen = function (event) {
 };
 ```
 
+## TestCredits
+```json
+{
+  "request": "TestCredits",
+  "id": "someid"
+}
+```
+When sending the above request to `CPH` you will get back a response that is filled with data filled from users that CPH has seen, and will take on the format from GetCredits
+
 ## ClearCredits
 ```json
 {
