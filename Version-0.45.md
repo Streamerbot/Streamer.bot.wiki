@@ -1,0 +1,36 @@
+# Version 0.45
+
+Jump to [New Features](#new-features)
+
+* Resizable window
+* Fixes to credits
+* Add auto reconnect option for twitch
+* Removed peak meter from speech to text tab
+* Only show errors when using Execute C# code, ignores warnings now
+* Execute C# code wasn't returning result
+* Fix some potential crashes originating from speech to text if its not present
+* Fix/update import/export to properly handle Execute C# Code/Method actions
+* Fix editing reward, certain values were not cleared
+* Add new HTTP Listener
+
+* Overhaul of certain thread related specifics, tldr; speedier, improvements all around
+* Rewrote Twitch API handling
+* Fix OBS Set Browser Source, invalid URLs would crash, taking down the queue they were running from
+* Make queues a bit more resilient to crashes
+* General performance improvements
+* Misc fixes
+* Many more I probably forgot
+
+***
+# New Features
+** Execute C# Code
+There is a new method that can be used:
+```csharp
+bool ExecuteMethod(string executeCode, string methodName);
+```
+Can be used to execute a method from another C# code action
+
+## HTTP Listener
+Added a new network service, HTTP listener.  This will allow you to make HTTP calls to get certain data, and also to run actions.
+
+See [HTTP Listener](HTTP-Listener) for full details and usage of this new capability
