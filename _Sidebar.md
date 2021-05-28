@@ -8,7 +8,7 @@
 * [Version 0.39](https://github.com/nate1280/ChannelPointsHandler/wiki/Version-0.39)
 * [Archives](https://github.com/nate1280/ChannelPointsHandler/wiki/Changelog-Archives)
 ### [Actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Actions)
-### [Sub-Actions](https://github.com/nate1280/ChannelsPointHandler/wiki/Sub-Actions)
+### [Sub-Actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions)
 * [Main](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#main)
 * [C#](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#c)
 * [File](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#file)
