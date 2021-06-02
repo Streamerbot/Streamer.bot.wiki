@@ -29,6 +29,7 @@
 * [Set GDI Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-GDI-Text)
 * Set Random Group Source Visible
 * Set Source Audio Tracks (**PENDING UPDATE FOR obs-websocket**)
+* Set Scene Filter State
 * Set Source Filter State
 * Set Source Mute State
 * [Set Source Visibility](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Source-Visibility)
