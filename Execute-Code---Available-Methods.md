@@ -82,10 +82,15 @@ string ObsSetRandomGroupSourceVisible(string scene, string groupName, int connec
 List<string> ObsGetGroupSources(string scene, string groupName, int connection = 0);
 void ObsSetBrowserSource(string scene, string source, string url, int connection = 0);
 void ObsSetGdiText(string scene, string source, string text, int connection = 0);
+bool ObsIsFilterEnabled(string scene, string filterName, int connection = 0);
 bool ObsIsFilterEnabled(string scene, string source, string filterName, int connection = 0);
+void ObsSetFilterState(string scene, string filterName, int state, int connection = 0);
 void ObsSetFilterState(string scene, string source, string filterName, int state, int connection = 0);
+void ObsShowFilter(string scene, string filterName, int connection = 0);
 void ObsShowFilter(string scene, string source, string filterName, int connection = 0);
+void ObsHideFilter(string scene, string filterName, int connection = 0);
 void ObsHideFilter(string scene, string source, string filterName, int connection = 0);
+void ObsToggleFilter(string scene, string filterName, int connection = 0);
 void ObsToggleFilter(string scene, string source, string filterName, int connection = 0);
 void ObsSetRandomFilterState(string scene, string source, int state, int connection = 0);
 void ObsSetSourceMuteState(string scene, string source, int state, int connection = 0);
