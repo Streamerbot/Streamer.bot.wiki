@@ -92,6 +92,7 @@ void ObsHideFilter(string scene, string filterName, int connection = 0);
 void ObsHideFilter(string scene, string source, string filterName, int connection = 0);
 void ObsToggleFilter(string scene, string filterName, int connection = 0);
 void ObsToggleFilter(string scene, string source, string filterName, int connection = 0);
+void ObsSetRandomFilterState(string scene, int state, int connection = 0);
 void ObsSetRandomFilterState(string scene, string source, int state, int connection = 0);
 void ObsSetSourceMuteState(string scene, string source, int state, int connection = 0);
 void ObsSourceMute(string scene, string source, string filterName, int connection = 0);
