@@ -7,7 +7,7 @@
 * [UDP Broadcast](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---UDP-Broadcast)
 # C#
 * [Execute C# Code](https://github.com/nate1280/ChannelPointHandler/wiki/Execute-Code)
-  * Available Methods
+  * [Available Methods](../Execute-Code---Available-Methods)
 * [Execute C# Method](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Method)
 # File
 * Read Random Line from File
