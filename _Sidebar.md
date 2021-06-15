@@ -24,9 +24,11 @@
 ### [Twitch](Twitch)
 * Polls
 * Predictions
-### [Websockets](Websockets)
-* [Server](Websocket-Server)
-* [Clients](Websocket-Clients)
+### [Servers/Clients](Servers--and-Clients)
+* [Websocket Server](Websocket-Server)
+* HTTP Server
+* UDP Server
+* [Websocket Clients](Websocket-Clients)
 ### [OBS](OBS)
 ### [SLOBS](SLOBS)
 ### [Settings](Settings)
