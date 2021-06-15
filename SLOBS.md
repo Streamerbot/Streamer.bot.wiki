@@ -1,0 +1,30 @@
+Configuration page for one or more connection(s) to SLOBS instance(s)
+
+Adding at least one connection will allow you to control your OBS either through the various [sub-actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#main) that have been included, or via the [Execute C# Code](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code) sub-action
+
+***
+
+`Right-Click` -> `Add` to define a new connection
+Give it a name and set the IP address and Port number of the OBS Websocket
+
+The Default values of `127.0.0.1` and `59650` will look for the out-of-box configuration for SLOBS installed on the same computer as CPH is running
+
+`Token` is required and can be obtained through the settings page for SLOBS
+
+Connections can be configured to `Auto Connect on Startup`, and to `Reconnect on Disconnect` with a retry interval you specify in seconds
+
+***
+
+Once configured, connected SLOBS sessions will report their status on this screen
+
+> Current Scene
+
+Shows the name of the currently broadcasting scene on that connection
+
+> Stream Status
+
+Shows the status of current streaming and recording activity
+
+> Sources
+
+Lists all sources present on the currently selected scene
