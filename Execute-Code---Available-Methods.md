@@ -131,6 +131,10 @@ void AddToCredits(string section, string value, bool json = true)
 ```csharp
 bool ObsIsFilterEnabled(string scene, string filterName, int connection = 0)
 ```
+## For Twitch Channel Rewards
+```csharp
+void UpdateRewardCooldown(string rewardId, int cooldown, bool additive = false);
+```
 ## For Slobs:
 ```csharp
 bool SlobsIsConnected(int connection = 0);
