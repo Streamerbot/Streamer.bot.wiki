@@ -17,17 +17,18 @@ Jump to [New Features](#new-features)
 * Fix OBS Set Browser Source, invalid URLs would crash, taking down the queue they were running from
 * Make queues a bit more resilient to crashes
 * General performance improvements
+* Add new event, present viewers
+* Add support for [Streamlabs!](#streamlabs)
 * Added support for another streaming app, [SLOBS!](#slobs-support)
-* Add auto reconnecting ability for twitch account
 * Fix Reward Set Cost sub-action
 * Add new sub-action to set a scene's filter state
 * Add support for [Twitch Polls and Predictions!](#twitch-polls-and-predictions)
-* Add new [Nessage event](#new-message-event)
+* Add new [Message event](#new-message-event)
 * Update commands to have more sources for triggering, they can be activated from sub and resub messages, new commands will default to message sources
 * Pass along the user's color in twitch messages and some relevant events
 * Update how cheers are handled, this means the loss of the `totalBits` variable, but full emote support and more has been gained
 * Fix creating/editing channel rewards
-* Add new sub-action to pause action queues, as well as accompanying execute c# methods
+* Add new sub-action to pause action queues, as well as accompanying Execute C# methods
 * Should no longer crash when you enter an invalid color when creating rewards
 * Miscellaneous fixes
 * Many more I probably forgot
@@ -41,6 +42,25 @@ bool ExecuteMethod(string executeCode, string methodName);
 ```
 Can be used to execute a method from another C# code action
 
+## New Events
+### Twitch - Present Viewers
+Internally the bot has an event that fires every 5 minutes to get a list of viewer that are present in your channel, I have exposed this event, primarily for use in Execute C#, so you can write your own script for points tracking, and a full system surrounding that.  An example of this may come later.
+
+### Streamlabs - Donations
+Much like twitch cheers, you can attach events for when someone donates to you.  Say someone donates $6.66 well, you can now perform actions on specific amounts, ranges, or just in general. Note, the amount is in whatever currency your streamlabs is setup to handle (or should be)
+
+### Streamlabs - Merchandise Purchase
+Do you host a merch store through streamlabs, well, you can add an event when someone buys a t-shirt, or a fancy new mouse pad, or any other item that might be in your store.
+
+### Twitch - Poll Created/Updated/Compelted
+These events will allow you do actions for when polls are used, do something fancy when a poll is created to alert your viewers that something is happening.  And/or do something when a poll is finished.
+
+### Twitch - Prediction Created/Update/Locked/Resolved/Canceled
+These events can all occur during a prediction, and much like the polls, can add a dynamic flair to your stream when they occur.
+
+### Twitch - Message
+This event will occur everytime a message comes through on twitch (this does not include the cheer event).  Add some level of interactivity when messages happen, and/or write your own HTML based chat!
+
 ## Credits
 Added a new test credits method, can be called from the Websocket server, or from the HTTP listener
 
@@ -48,6 +68,11 @@ Added a new test credits method, can be called from the Websocket server, or fro
 Added a new network service, HTTP listener.  This will allow you to make HTTP calls to get certain data, and also to run actions.
 
 See [HTTP Listener](HTTP-Listener) for full details and usage of this new capability
+
+## Streamlabs!
+You can now connect to your Streamlabs account and get donation and merchandise purchase events.  To configure this, you will need to obtain your socket api token, and set this within the settings. There is no sign in authorization to do this at the moment due to how long it takes to get this approved.
+
+2 new events are added for streamlabs, and they are also included in the websocket broadcast
 
 ## SLOBS Support!
 A new addition to CPH, you can now control SLOBS the same way you can control OBS!  Feature set should be parity, along with a whole new slew of Execute C# code methods to use for it as well.
