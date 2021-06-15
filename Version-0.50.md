@@ -22,7 +22,7 @@ Jump to [New Features](#new-features)
 * Add auto reconnecting ability for twitch account
 * Fix Reward Set Cost sub-action
 * Add new sub-action to set a scene's filter state
-* Add new [message event](#new-message-event!)
+* Add new [Nessage event](#new-message-event)
 * Update commands to have more sources for triggering, they can be activated from sub and resub messages
 * Pass along the user's color in twitch messages and some relevant events
 * Update how cheers are handled, this means the loss of the `totalBits` variable, but full emote support and more has been gained
