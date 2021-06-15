@@ -2,4 +2,4 @@
 
 Monitor chat for successful uninterrupted completion of an emote pyramid and execute an [Action](https://github.com/nate1280/ChannelPointsHandler/wiki/Actions)
 
-Supports emotes from Twitch, [BetterTwitchTV](https://betterttv.com/) and [FrankerFaceZ](https://www.frankerfacez.com/)
+As of v0.50, this feature supports emotes from Twitch, [BetterTwitchTV](https://betterttv.com/) and [FrankerFaceZ](https://www.frankerfacez.com/)
