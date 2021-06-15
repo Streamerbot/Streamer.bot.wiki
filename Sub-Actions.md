@@ -21,7 +21,7 @@
 # OBS
 * [Flip Source](Sub-Action---Flip-Source)
 * [Get Current Scene](Sub-Action---Get-Current-Scene)
-* Hide Group's Sources
+* [Hide Group's Sources](Sub-Action---Hide-Group's-Sources)
 * Hide Source's Filters
 * Raw
 * [Recording](Sub-Action---Recording)
