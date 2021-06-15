@@ -5,7 +5,7 @@ Adding at least one connection will allow you to control your OBS either through
 ***
 
 `Right-Click` -> `Add` to define a new connection
-Give it a name and set the IP address and Port number of the OBS Websocket
+Give it a name and set the IP address and Port number of your SLOBS installation
 
 The Default values of `127.0.0.1` and `59650` will look for the out-of-box configuration for SLOBS installed on the same computer as CPH is running
 
