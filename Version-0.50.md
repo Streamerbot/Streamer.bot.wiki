@@ -83,7 +83,7 @@ Added a new test credits method, can be called from the Websocket server, or fro
 ## HTTP Server
 Added a new network service, HTTP listener. This will allow you to make HTTP calls to get certain data, and also to run actions.
 
-See [HTTP Listener](HTTP-Listener) for full details and usage of this new capability
+See [HTTP Server](HTTP-Server) for full details and usage of this new capability
 
 ## Streamlabs!
 You can now connect to your Streamlabs account and get donation and merchandise purchase events. To configure this, you will need to obtain your socket api token, and set this within the settings. There is no sign in authorization to do this at the moment due to how long it takes to get this approved.
