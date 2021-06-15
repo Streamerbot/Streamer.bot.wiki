@@ -1,4 +1,12 @@
-# So, this is the version where ChannelPointsHandler is now known as ***********!
+First off, Happy Birthday ChannelPointsHandler, you turned 1 on June 16th 2020, and as a celebration, a massive update, packed with new features and fixes all around.
+
+Thank you everyone for deciding to use this piece of software that I write in my spare time, and sometimes, don't update for months 😄
+
+While I was waiting for the UI update for the next part, I thought maybe it was time to accelerate the renaming of ChannelPointsHandler, since it has turned into sooo much more then just that.
+
+So, I now give you...
+
+*********** v0.50!
 
 Jump to [New Features](#new-features)
 
