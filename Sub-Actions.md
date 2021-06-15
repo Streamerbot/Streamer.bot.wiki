@@ -6,9 +6,9 @@
 * [Set Timer State](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Timer-State)
 * [UDP Broadcast](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---UDP-Broadcast)
 # C#
-* [Execute C# Code](https://github.com/nate1280/ChannelPointHandler/wiki/Execute-Code)
-  * [Available Methods](../Execute-Code---Available-Methods)
-* [Execute C# Method](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Method)
+* [Execute C# Code](Execute-Code)
+  * [Available Methods](Execute-Code---Available-Methods)
+* [Execute C# Method](Execute-Method)
 # File
 * Read Random Line from File
 * Write to File
