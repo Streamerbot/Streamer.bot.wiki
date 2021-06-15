@@ -1,5 +1,7 @@
 You'll be able to setup an HTTP listener within CPH to make HTTP queries to execute actions and query for data.
 
+![HTTP Server Settings](https://user-images.githubusercontent.com/3193453/121987897-5ec18b00-cd67-11eb-9ec8-3786248b909a.png)
+
 Most methods mirror the Websocket Server requests that you can make
 
 # Available Methods
