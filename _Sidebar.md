@@ -14,8 +14,8 @@
 * [File](Sub-Actions#file)
 * [Logic](Sub-Actions#logic)
 * [OBS](Sub-Actions#obs)
-* Rewards
-* SLOBS
+* [Rewards](Sub-Actions#rewards)
+* [SLOBS](Sub-Actions#slobs-v050)
 * [Twitch](Sub-Actions#twitch)
 ### [Channel Point Rewards](Channel-Point-Rewards)
 ### [Commands](Commands)
