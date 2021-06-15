@@ -41,6 +41,23 @@
 * Set Cost
 * Set Enabled State
 * Set Paused State
+# SLOBS
+* Flip Source
+* Get Current Scene
+* Hide Group's Sources
+* Hide Source's Filters
+* Recording
+* Rotate Source
+* Set Active Scene
+* Set Browser Source URL
+* Set GDI Text
+* Set Random Group Source Visible
+* Set Scene Filter State
+* Set Source Filter State
+* Set Source Mute State
+* Set Source Visibility
+* Set State of a Random Filter
+* Streaming
 # Sounds
 * Play Sound
 * Play Sound from Folder
