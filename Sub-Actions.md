@@ -2,6 +2,7 @@
 * [Action](Sub-Action---Action)
 * [Get Quote](Sub-Action---Get-Quote)
 * [Perform Command](Sub-Action---Perform-Command)
+* Set Action Queue Pause State (v0.50+)
 * [Set Command State](Sub-Action---Set-Command-State)
 * [Set Timer State](Sub-Action---Set-Timer-State)
 * [UDP Broadcast](Sub-Action---UDP-Broadcast)
@@ -40,8 +41,9 @@
 * Configure Reward
 * Set Cost
 * Set Enabled State
+* Set Global Cooldown (v0.50+)
 * Set Paused State
-# SLOBS
+# SLOBS (v0.50+)
 * Flip Source
 * Get Current Scene
 * Hide Group's Sources
