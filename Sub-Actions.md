@@ -29,7 +29,7 @@
 * [Set Active Scene ](Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
 * [Set GDI Text](Sub-Action---Set-GDI-Text)
-* Set Random Group Source Visible
+* [Set Random Group Source Visible](Sub-Action---Set-Random-Group-Source-Visible)
 * Set Source Audio Tracks (**PENDING UPDATE FOR obs-websocket**)
 * Set Scene Filter State
 * Set Source Filter State
@@ -53,7 +53,7 @@
 * [Set Active Scene ](Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
 * [Set GDI Text](Sub-Action---Set-GDI-Text)
-* Set Random Group Source Visible
+* [Set Random Group Source Visible](Sub-Action---Set-Random-Group-Source-Visible)
 * Set Scene Filter State
 * Set Source Filter State
 * Set Source Mute State
