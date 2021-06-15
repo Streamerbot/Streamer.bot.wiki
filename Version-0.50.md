@@ -19,8 +19,14 @@ Jump to [New Features](#new-features)
 * Fix OBS Set Browser Source, invalid URLs would crash, taking down the queue they were running from
 * Make queues a bit more resilient to crashes
 * General performance improvements
-* Misc fixes
-
+* Add auto reconnecting ability for twitch account
+* Fix Reward Set Cost sub-action
+* Add new sub-action to set a scene's filter state
+* Add new [message event](#new-message-event!)
+* Update commands to have more sources for triggering, they can be activated from sub and resub messages
+* Pass along the user's color in twitch messages and some relevant events
+* Update how cheers are handled, this means the loss of the `totalBits` variable, but full emote support and more has been gained
+* Miscellaneous fixes
 * Many more I probably forgot
 
 ***
@@ -45,3 +51,11 @@ A new addition to CPH, you can now control SLOBS the same way you can control OB
 
 ## Twitch Polls and Predictions!
 Create and resolve twitch polls right from within the app; assign actions to the creation/updating/ending of a poll.  These events can also be broadcasted across the websocket server so you can create dynamic webpages to use within OBS/SLOBS
+
+## BTTV/FFZ/Cheermotes
+BTTZ/FFZ have been integrated into the Twitch chat library, so along side emotes that are sent within a twitch message, positions and locations of BTTV/FFZ emotes are also determined and passed along.
+
+## New Message Event!
+Added a new event for all messages that come through Twitch
+
+## 
