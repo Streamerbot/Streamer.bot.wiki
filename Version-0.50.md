@@ -1,5 +1,3 @@
-# Version 0.50
-
 # So, this is the version where ChannelPointsHandler is now known as ***********!
 
 Jump to [New Features](#new-features)
@@ -23,9 +21,11 @@ Jump to [New Features](#new-features)
 * Fix Reward Set Cost sub-action
 * Add new sub-action to set a scene's filter state
 * Add new [Nessage event](#new-message-event)
-* Update commands to have more sources for triggering, they can be activated from sub and resub messages
+* Update commands to have more sources for triggering, they can be activated from sub and resub messages, new commands will default to message sources
 * Pass along the user's color in twitch messages and some relevant events
 * Update how cheers are handled, this means the loss of the `totalBits` variable, but full emote support and more has been gained
+* Fix creating/editing channel rewards
+* Add new sub-action to pause action queues, as well as accompanying execute c# methods
 * Miscellaneous fixes
 * Many more I probably forgot
 
@@ -58,4 +58,60 @@ BTTZ/FFZ have been integrated into the Twitch chat library, so along side emotes
 ## New Message Event!
 Added a new event for all messages that come through Twitch
 
-## 
+# More New Execute C# Methods
+## For OBS:
+```csharp
+bool ObsIsFilterEnabled(string scene, string filterName, int connection = 0)
+```
+## For Slobs:
+```csharp
+bool SlobsIsConnected(int connection = 0)
+bool SlobsConnect(int connection = 0)
+void SlobsDisconnect(int connection = 0)
+bool SlobsIsStreaming(int connection = 0)
+void SlobsStopStreaming(int connection = 0)
+void SlobsStartStreaming(int connection = 0)
+bool SlobsIsRecording(int connection = 0)
+void SlobsStartRecording(int connection = 0)
+void SlobsStopRecording(int connection = 0)
+void SlobsPauseRecording(int connection = 0)
+void SlobsResumeRecording(int connection = 0)
+void SlobsSetScene(string sceneName, int connection = 0)
+string SlobsGetCurrentScene(int connection = 0)
+bool SlobsIsSourceVisible(string scene, string source, int connection = 0)
+void SlobsSetSourceVisibility(string scene, string source, bool visible, int connection = 0)
+void SlobsShowSource(string scene, string source, int connection = 0)
+void SlobsHideSource(string scene, string source, int connection = 0)
+void SlobsHideGroupsSources(string scene, string groupName, int connection = 0)
+string SlobsSetRandomGroupSourceVisible(string scene, string groupName, int connection = 0)
+List<string> SlobsGetGroupSources(string scene, string groupName, int connection = 0)
+void SlobsSetBrowserSource(string scene, string source, string url, int connection = 0)
+void SlobsSetGdiText(string scene, string source, string text, int connection = 0)
+bool SlobsIsFilterEnabled(string scene, string filterName, int connection = 0)
+bool SlobsIsFilterEnabled(string scene, string source, string filterName, int connection = 0)
+void SlobsSetFilterState(string scene, string filterName, int state, int connection = 0)
+void SlobsSetFilterState(string scene, string source, string filterName, int state, int connection = 0)
+void SlobsShowFilter(string scene, string filterName, int connection = 0)
+void SlobsShowFilter(string scene, string source, string filterName, int connection = 0)
+void SlobsHideFilter(string scene, string filterName, int connection = 0)
+void SlobsHideFilter(string scene, string source, string filterName, int connection = 0)
+void SlobsToggleFilter(string scene, string filterName, int connection = 0)
+void SlobsToggleFilter(string scene, string source, string filterName, int connection = 0)
+void SlobsSetRandomFilterState(string scene, int state, int connection = 0)
+void SlobsSetRandomFilterState(string scene, string source, int state, int connection = 0)
+void SlobsSetSourceMuteState(string scene, string source, int state, int connection = 0)
+void SlobsSourceMute(string scene, string source, string filterName, int connection = 0)
+void SlobsSourceUnMute(string scene, string source, string filterName, int connection = 0)
+void SlobsSourceMuteToggle(string scene, string source, string filterName, int connection = 0)
+```
+## For Pausing Action Queues
+```csharp
+void PauseActionQueue(string name)
+void PauseAllActionQueues()
+void ResumeActionQueue(string name, bool clear = false)
+void ResumeAllActionQueues(bool clear = false)
+```
+## Miscellaneous Methods
+```csharp
+List<Cheermote> GetCheermotes()
+```
