@@ -1,3 +1,5 @@
+New with v0.50, CPH can now control your instances of Streamlabs OBS!
+
 Configuration page for one or more connection(s) to SLOBS instance(s)
 
 Adding at least one connection will allow you to control your OBS either through the various [sub-actions](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Actions#main) that have been included, or via the [Execute C# Code](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code) sub-action
