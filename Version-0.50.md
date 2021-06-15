@@ -1,6 +1,6 @@
 # Version 0.50
 
-So, this is the version where ChannelPointsHandler is now known as ***********!
+# So, this is the version where ChannelPointsHandler is now known as ***********!
 
 Jump to [New Features](#new-features)
 
@@ -20,6 +20,7 @@ Jump to [New Features](#new-features)
 * Make queues a bit more resilient to crashes
 * General performance improvements
 * Misc fixes
+
 * Many more I probably forgot
 
 ***
@@ -38,3 +39,9 @@ Added a new test credits method, can be called from the Websocket server, or fro
 Added a new network service, HTTP listener.  This will allow you to make HTTP calls to get certain data, and also to run actions.
 
 See [HTTP Listener](HTTP-Listener) for full details and usage of this new capability
+
+## SLOBS Support!
+A new addition to CPH, you can now control SLOBS the same way you can control OBS!  Feature set should be parity, along with a whole new slew of Execute C# code methods to use for it as well.
+
+## Twitch Polls and Predictions!
+Create and resolve twitch polls right from within the app; assign actions to the creation/updating/ending of a poll.  These events can also be broadcasted across the websocket server so you can create dynamic webpages to use within OBS/SLOBS
