@@ -1,0 +1,1 @@
+All things Twitch related will eventually wind up on this tab, but for now, this is where you can find the options for Polls and Predictions, available as of v0.50
