@@ -44,20 +44,20 @@
 * Set Global Cooldown (v0.50+)
 * Set Paused State
 # SLOBS (v0.50+)
-* Flip Source
-* Get Current Scene
+* [Flip Source](Sub-Action---Flip-Source)
+* [Get Current Scene](Sub-Action---Get-Current-Scene)
 * Hide Group's Sources
 * Hide Source's Filters
-* Recording
-* Rotate Source
-* Set Active Scene
+* [Recording](Sub-Action---Recording)
+* [Rotate Source](Sub-Action---Rotate-Source)
+* [Set Active Scene ](Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
-* Set GDI Text
+* [Set GDI Text](Sub-Action---Set-GDI-Text)
 * Set Random Group Source Visible
 * Set Scene Filter State
 * Set Source Filter State
 * Set Source Mute State
-* Set Source Visibility
+* [Set Source Visibility](Sub-Action---Set-Source-Visibility)
 * Set State of a Random Filter
 * Streaming
 # Sounds
