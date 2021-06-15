@@ -36,7 +36,7 @@
 * Set Source Mute State
 * [Set Source Visibility](Sub-Action---Set-Source-Visibility)
 * Set State of a Random Filter
-* Streaming
+* [Streaming](Sub-Action---Streaming)
 # Rewards
 * Configure Reward
 * Set Cost
@@ -59,7 +59,7 @@
 * Set Source Mute State
 * [Set Source Visibility](Sub-Action---Set-Source-Visibility)
 * Set State of a Random Filter
-* Streaming
+* [Streaming](Sub-Action---Streaming)
 # Sounds
 * Play Sound
 * Play Sound from Folder
