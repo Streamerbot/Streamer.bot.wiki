@@ -8,7 +8,7 @@ While I was waiting for the UI update for the next part, I thought maybe it was 
 
 So, I now give you...
 
-![Streamer.bot](https://user-images.githubusercontent.com/3193453/121985357-9c6fe500-cd62-11eb-9316-5cb66bc5b44b.png)
+[![Streamer.bot](https://user-images.githubusercontent.com/3193453/121985357-9c6fe500-cd62-11eb-9316-5cb66bc5b44b.png)](https://streamer.bot/)
 
 One added note, since their have been quite a few asking about this, I have also setup a [Patreon](https://www.patreon.com/nate1280) which should be going live the same day as this release, and will likely be evolving a bit over the next month as I try to figure things out.
 
