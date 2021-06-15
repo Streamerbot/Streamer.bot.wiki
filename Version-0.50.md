@@ -1,4 +1,6 @@
-# Version 0.45
+# Version 0.50
+
+So, this is the version where ChannelPointsHandler is now known as ***********!
 
 Jump to [New Features](#new-features)
 
