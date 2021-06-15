@@ -44,4 +44,5 @@
 * [Pyramids](Settings---Pyramids)
 * Quotes
 * Sub Counter
+### [Variables](Variables)
 ### [About](About)
