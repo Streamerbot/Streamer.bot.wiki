@@ -1,10 +1,10 @@
 # Main
-* [Action](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Action)
-* [Get Quote](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Get-Quote)
-* [Perform Command](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Perform-Command)
-* [Set Command State](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Command-State)
-* [Set Timer State](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Timer-State)
-* [UDP Broadcast](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---UDP-Broadcast)
+* [Action](Sub-Action---Action)
+* [Get Quote](Sub-Action---Get-Quote)
+* [Perform Command](Sub-Action---Perform-Command)
+* [Set Command State](Sub-Action---Set-Command-State)
+* [Set Timer State](Sub-Action---Set-Timer-State)
+* [UDP Broadcast](Sub-Action---UDP-Broadcast)
 # C#
 * [Execute C# Code](Execute-Code)
   * [Available Methods](Execute-Code---Available-Methods)
@@ -18,22 +18,22 @@
 * if
 * Set Argument
 # OBS
-* [Flip Source](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Flip-Source)
-* [Get Current Scene](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Get-Current-Scene)
+* [Flip Source](Sub-Action---Flip-Source)
+* [Get Current Scene](Sub-Action---Get-Current-Scene)
 * Hide Group's Sources
 * Hide Source's Filters
 * Raw
-* [Recording](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Recording)
-* [Rotate Source](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Rotate-Source)
-* [Set Active Scene ](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action----Set-Active-Scene)
+* [Recording](Sub-Action---Recording)
+* [Rotate Source](Sub-Action---Rotate-Source)
+* [Set Active Scene ](Sub-Action----Set-Active-Scene)
 * Set Browser Source URL
-* [Set GDI Text](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-GDI-Text)
+* [Set GDI Text](Sub-Action---Set-GDI-Text)
 * Set Random Group Source Visible
 * Set Source Audio Tracks (**PENDING UPDATE FOR obs-websocket**)
 * Set Scene Filter State
 * Set Source Filter State
 * Set Source Mute State
-* [Set Source Visibility](https://github.com/nate1280/ChannelPointsHandler/wiki/Sub-Action---Set-Source-Visibility)
+* [Set Source Visibility](Sub-Action---Set-Source-Visibility)
 * Set State of a Random Filter
 * Streaming
 # Rewards
