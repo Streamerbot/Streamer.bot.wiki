@@ -46,7 +46,7 @@
 # SLOBS (v0.50+)
 * [Flip Source](Sub-Action---Flip-Source)
 * [Get Current Scene](Sub-Action---Get-Current-Scene)
-* Hide Group's Sources
+* [Hide Group's Sources](Sub-Action---Hide-Group's-Sources)
 * Hide Source's Filters
 * [Recording](Sub-Action---Recording)
 * [Rotate Source](Sub-Action---Rotate-Source)
@@ -65,7 +65,7 @@
 * Play Sound from Folder
 # Twitch
 * Get Follow Age Info for Target
-* Get User Info for Target
+* [Get User Info for Target](Sub-Action---Get-User-Info-for-Target)
 * Send Message to Channel
 * Timeout User
 * Update Redemption Status
