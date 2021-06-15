@@ -32,7 +32,8 @@ public void Dispose()
     // place your dispose code here
 }
 ```
-You will be able to make calls to internal ChannelPointsHandler methods using a special `CPH` class, and all the methods available for use are [here](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code---Available-Methods)
+You will be able to make calls to internal ChannelPointsHandler methods using a special `CPH` class.  You can see all the available methods at:
+### [Available Methods](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code---Available-Methods)
 
 ## Compiling Log
 Shows some general information based on what buttons you've pressed, this will show any compiler errors, and general information when trying to find references
