@@ -67,5 +67,5 @@
 * Get Follow Age Info for Target
 * [Get User Info for Target](Sub-Action---Get-User-Info-for-Target)
 * Send Message to Channel
-* Timeout User
+* [Timeout User](Sub-Action---Timeout-User)
 * Update Redemption Status
