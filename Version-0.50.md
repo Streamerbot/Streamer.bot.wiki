@@ -25,7 +25,7 @@ Jump to [New Features](#new-features)
 * Fix some potential crashes originating from speech to text if its not present
 * Fix/update import/export to properly handle Execute C# Code/Method actions
 * Fix editing reward, certain values were not cleared
-* Add new [HTTP Listener](#http-listener)
+* Add new [HTTP Server](#http-server)
 * Overhaul of certain thread related specifics, tldr; speedier, improvements all around
 * Rewrote Twitch API handling
 * Fix OBS Set Browser Source, invalid URLs would crash, taking down the queue they were running from
@@ -46,6 +46,8 @@ Jump to [New Features](#new-features)
 * Should no longer crash when you enter an invalid color when creating rewards
 * Miscellaneous fixes
 * Many more I probably forgot
+
+There is even a TouchPortal plugin built to support Streamer.bot! A StreamDeck plugin is also in the works.
 
 ***
 # New Features
@@ -78,7 +80,7 @@ This event will occur every time a message comes through on twitch (this does no
 ## Credits
 Added a new test credits method, can be called from the Websocket server, or from the HTTP listener
 
-## HTTP Listener
+## HTTP Server
 Added a new network service, HTTP listener. This will allow you to make HTTP calls to get certain data, and also to run actions.
 
 See [HTTP Listener](HTTP-Listener) for full details and usage of this new capability
