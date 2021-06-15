@@ -6,7 +6,7 @@ While I was waiting for the UI update for the next part, I thought maybe it was 
 
 So, I now give you...
 
-*********** v0.50!
+# *********** v0.50!
 
 Jump to [New Features](#new-features)
 
