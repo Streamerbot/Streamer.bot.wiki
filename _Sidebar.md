@@ -21,14 +21,18 @@
 * [Commands](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text#commands)
 * [Settings](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text#settings)
 * [Log](https://github.com/nate1280/ChannelPointsHandler/wiki/Speech-to-Text#log)
+### [Twitch](Twitch)
+* Polls
+* Predictions
 ### [Websockets](https://github.com/nate1280/ChannelPointsHandler/wiki/Websockets)
 * [Server](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server)
 * [Clients](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Clients)
-### [OBS](https://github.com/nate1280/ChannelPointsHandler/wiki/OBS)
-### [Settings](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings)
-* [General](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---General)
-* [Twitch Accounts](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---Twitch-Accounts)
-* [Groups](https://github.com/nate1280/ChannelPointsHandler/wiki/Settings---Groups)
+### [OBS](OBS)
+### [SLOBS](SLBS)
+### [Settings](Settings)
+* [General](Settings---General)
+* [Twitch Accounts](Settings---Twitch-Accounts)
+* [Groups](Settings---Groups)
 * Events
 * File Watcher
 * Timed Actions
