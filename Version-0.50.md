@@ -11,21 +11,24 @@ Jump to [New Features](#new-features)
 * Fix some potential crashes originating from speech to text if its not present
 * Fix/update import/export to properly handle Execute C# Code/Method actions
 * Fix editing reward, certain values were not cleared
-* Add new HTTP Listener
+* Add new [HTTP Listener](#http-listener)
 * Overhaul of certain thread related specifics, tldr; speedier, improvements all around
 * Rewrote Twitch API handling
 * Fix OBS Set Browser Source, invalid URLs would crash, taking down the queue they were running from
 * Make queues a bit more resilient to crashes
 * General performance improvements
+* Added support for another streaming app, [SLOBS!](#slobs-support)
 * Add auto reconnecting ability for twitch account
 * Fix Reward Set Cost sub-action
 * Add new sub-action to set a scene's filter state
+* Add support for [Twitch Polls and Predictions!](#twitch-polls-and-predictions)
 * Add new [Nessage event](#new-message-event)
 * Update commands to have more sources for triggering, they can be activated from sub and resub messages, new commands will default to message sources
 * Pass along the user's color in twitch messages and some relevant events
 * Update how cheers are handled, this means the loss of the `totalBits` variable, but full emote support and more has been gained
 * Fix creating/editing channel rewards
 * Add new sub-action to pause action queues, as well as accompanying execute c# methods
+* Should no longer crash when you enter an invalid color when creating rewards
 * Miscellaneous fixes
 * Many more I probably forgot
 
@@ -55,13 +58,19 @@ Create and resolve twitch polls right from within the app; assign actions to the
 ## BTTV/FFZ/Cheermotes
 BTTZ/FFZ have been integrated into the Twitch chat library, so along side emotes that are sent within a twitch message, positions and locations of BTTV/FFZ emotes are also determined and passed along.
 
+A side effect of this update, Pyramids now support BTTV and FFZ emotes!
+
 ## New Message Event!
-Added a new event for all messages that come through Twitch
+Added a new event for all messages that come through Twitch, in combination with the BTTV/FFZ change, all relevant message data is now sent across in the websocket broadcasts.  There is also a spot to assign actions to, but due to the nature of this event, I would highly recommend only an Execute C# action be used with it, as it will require more parsing then what is capable with the basic sub-actions.
 
 # More New Execute C# Methods
 ## For OBS:
 ```csharp
 bool ObsIsFilterEnabled(string scene, string filterName, int connection = 0)
+```
+## For Twitch Channel Rewards
+```csharp
+void UpdateRewardCooldown(string rewardId, int cooldown, bool additive = false);
 ```
 ## For Slobs:
 ```csharp
