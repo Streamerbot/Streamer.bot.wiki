@@ -40,7 +40,7 @@
 * [Groups](Settings---Groups)
 * Events
 * File Watcher
-* Timed Actions
+* [Timed Actions](Setting---Timed-Actions)
 * [Pyramids](Settings---Pyramids)
 * Quotes
 * Sub Counter
