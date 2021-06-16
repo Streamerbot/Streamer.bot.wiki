@@ -1,4 +1,4 @@
-First off, Happy Birthday ChannelPointsHandler, you turned 1 on June 16th 2020, and as a celebration, a massive update, packed with new features and fixes all around.
+First off, Happy Birthday ChannelPointsHandler, you turned 1 on June 16th 2021, and as a celebration, a massive update, packed with new features and fixes all around.
 
 Thank you everyone for deciding to use this piece of software that I write in my spare time, and sometimes, don't update for months 😄 This community has been something special, and is very dear to my heart.  The VR community at large has had such an impact on me that I can't begin to thank you all enough for. From landing a job at a VR company (LIV), to finding that someone special in my life (Lithaya, if I may, I'd like to dedicate this release to you), and for many great friends along the way.
 
