@@ -33,7 +33,7 @@
 * Set Source Audio Tracks (**PENDING UPDATE FOR obs-websocket**)
 * Set Scene Filter State
 * Set Source Filter State
-* Set Source Mute State
+* [Set Source Mute State](Sub-Action---Set-Source-Mute-State)
 * [Set Source Visibility](Sub-Action---Set-Source-Visibility)
 * Set State of a Random Filter
 * [Streaming](Sub-Action---Streaming)
@@ -56,7 +56,7 @@
 * [Set Random Group Source Visible](Sub-Action---Set-Random-Group-Source-Visible)
 * Set Scene Filter State
 * Set Source Filter State
-* Set Source Mute State
+* [Set Source Mute State](Sub-Action---Set-Source-Mute-State)
 * [Set Source Visibility](Sub-Action---Set-Source-Visibility)
 * Set State of a Random Filter
 * [Streaming](Sub-Action---Streaming)
