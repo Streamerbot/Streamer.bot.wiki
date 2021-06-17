@@ -13,6 +13,17 @@ The Default values of `127.0.0.1` and `59650` will look for the out-of-box confi
 
 `Token` is required and can be obtained through the settings page for SLOBS
 
+![SLOBS settings](https://user-images.githubusercontent.com/83528540/122339880-810b0280-cf39-11eb-9453-f6e4e6473f1e.png)
+> Token
+
+In SLOBS settings go to **Remote Control**
+
+Click to reveal the QR code and then click **Show Details**
+
+You can now copy the `API Token` into the Streamer.Bot connection window
+
+***
+
 Connections can be configured to `Auto Connect on Startup`, and to `Reconnect on Disconnect` with a retry interval you specify in seconds
 
 ***
