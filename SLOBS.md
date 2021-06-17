@@ -30,6 +30,8 @@ Connections can be configured to `Auto Connect on Startup`, and to `Reconnect on
 
 Once configured, connected SLOBS sessions will report their status on this screen
 
+![SLOBS connection](https://user-images.githubusercontent.com/83528540/122341198-1fe42e80-cf3b-11eb-9c5e-42217878766d.png)
+
 > Current Scene
 
 Shows the name of the currently broadcasting scene on that connection
