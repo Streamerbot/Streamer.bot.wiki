@@ -32,7 +32,7 @@
 * [WebSocket Server](Websocket-Server)
 * [HTTP Server](HTTP-Server)
 * UDP Server
-* [Websocket Clients](Websocket-Clients)
+* [WebSocket Clients](Websocket-Clients)
 ### [OBS](OBS)
 ### [SLOBS](SLOBS)
 ### [Settings](Settings)
