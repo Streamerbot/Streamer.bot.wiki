@@ -29,7 +29,7 @@
 * Polls
 * Predictions
 ### [Servers/Clients](Servers--and-Clients)
-* [Websocket Server](Websocket-Server)
+* [WebSocket Server](Websocket-Server)
 * [HTTP Server](HTTP-Server)
 * UDP Server
 * [Websocket Clients](Websocket-Clients)
