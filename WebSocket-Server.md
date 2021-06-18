@@ -5,7 +5,7 @@ Connect to `CPH` with a websocket client, whether its from `JS`, or some other l
 ***
 By going to the `Websockets` tab, and then the `Server` tab, you can change what `IP`, `Port` and the `endpoint` the server will listen on, as well as toggle it to auto start on application launch.
 
-Next to this you can select which event will be broadcast.
+As of [Version 0.52](Version-0.52) the client connecting needs to [subscribe](WebSocket-Server-Events) to the events it wishes to receive.
 
 **Note** This is a work in progress document, and will be updated over time
 
