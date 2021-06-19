@@ -8,6 +8,7 @@ Jump to [New Features](#new-features)
 * Fix Action Queue UI not working
 * Did someone say, [StreamElements](#streamelements) support?
 * WebSocket Server events have been re-worked, read [here](#websocket-server-events) for more info
+* Fix issues with Bot login
 * Miscellaneous fixes
 * Many more I probably forgot
 
