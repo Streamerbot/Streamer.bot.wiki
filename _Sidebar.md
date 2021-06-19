@@ -1,6 +1,6 @@
 ### [Home](https://github.com/nate1280/ChannelPointHandler/wiki/)
 ### Changelogs
-* [Streamer.bot 0.53](Version-0.52) (**current**)
+* [Streamer.bot 0.53](Version-0.53) (**current**)
 * [Streamer.bot 0.52](Version-0.52)
 * [Streamer.bot 0.51](Version-0.51)
 * [Streamer.bot 0.50](Version-0.50)
