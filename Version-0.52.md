@@ -1,5 +1,7 @@
 Visit the main update for [Streamer.bot 0.50](Version-0.50) to see all the shiny new features and updates.
 
+Since I forgot to update the Twitch client keys in the initial release, this version will request a re-authorization to twitch.
+
 Jump to [New Features](#new-features)
 
 * Hopefully final fix for BTTV/FFZ emotes
