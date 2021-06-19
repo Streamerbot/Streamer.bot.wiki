@@ -12,6 +12,8 @@ Jump to [New Features](#new-features)
 * Miscellaneous fixes
 * Many more I probably forgot
 
+To re-authorize both accounts, the easiest way is to use 2 different browsers, connect your main account using your default browser, then change the default browser to another one, login with your bot account, and then authorize the bot account.
+
 ***
 # New Features
 
