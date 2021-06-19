@@ -1,4 +1,4 @@
-Visit the main update for [Streamer.bot 0.50](Version-0.50) to see all the shiny new features and updates.
+Visit the main update for [Streamer.bot 0.50](Version-0.50) to see all the shiny new features and updates. Also see [Streamer.bot 0.51](Version-0.51) for more fixes
 
 Since I forgot to update the Twitch client keys in the initial release, this version will request a re-authorization to twitch.
 
