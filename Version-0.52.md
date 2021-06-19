@@ -5,7 +5,7 @@ Since I forgot to update the Twitch client keys in the initial release, this ver
 Jump to [New Features](#new-features)
 
 * Hopefully final fix for BTTV/FFZ emotes
-* Add new Does Not Exist operator for the if logic Sub-Action
+* Add new `Does Not Exist` operator for the if logic Sub-Action
 * Fix Action Queue UI not working
 * Did someone say, [StreamElements](#streamelements) support?
 * WebSocket Server events have been re-worked, read [here](#websocket-server-events) for more info
