@@ -3,7 +3,7 @@ With [Version 0.52](Version-0.52), I have changed how events are broadcasted to 
 ```json
 {
     "request": "Subscribe",
-    "sources": {
+    "events": {
         "Twitch": ["Cheer"]
     },
     "id": "<your id>"
