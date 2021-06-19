@@ -1,4 +1,4 @@
-Visit [Streamer.bot 0.50](Version-0.50) to see all the shiny new features and updates.
+Visit the main update for [Streamer.bot 0.50](Version-0.50) to see all the shiny new features and updates.
 
 Jump to [New Features](#new-features)
 
@@ -16,6 +16,8 @@ Jump to [New Features](#new-features)
 You can now connect to your StreamElements account and get tip events. To configure this, you will need to obtain your JWT token, and set this within the settings. There is no sign in authorization to do this at the moment due to how long it takes to get this approved.
 
 1 new event is added for StreamElements, and they are also included in the Websocket broadcast
+
+This capability is experimental, its very hard to test for StreamElements, I would need more data, specifically debug logging of someone using it and receiving events to be able to extend its capabilities.
 
 ## WebSocket Server Events
 Given there there are now 53 events that can be broadcast over the webserver socket, I thought it best to change this to a subscription type setup, so that way each socket can control its own events it receives.
