@@ -1,6 +1,6 @@
 Connect to `CPH` with a websocket client, whether its from `JS`, or some other language, and react to events that happen within `CPH` in real time, and/or even from custom events you can emit from within the [Execute C# Code](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code)
 
-![Websocket Server settings](https://user-images.githubusercontent.com/3193453/121987958-7862d280-cd67-11eb-84da-1e8bd2e2aaa2.png)
+![Websocket Server settings](https://user-images.githubusercontent.com/86408418/123519236-e8475600-d6a1-11eb-8b9c-ef7390e48968.png)
 
 ***
 By going to the `Websockets` tab, and then the `Server` tab, you can change what `IP`, `Port` and the `endpoint` the server will listen on, as well as toggle it to auto start on application launch.
