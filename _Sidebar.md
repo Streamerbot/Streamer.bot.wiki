@@ -45,7 +45,7 @@
 * File Watcher
 * [Timed Actions](Setting---Timed-Actions)
 * [Pyramids](Settings---Pyramids)
-* Quotes
+* [Quotes](Quotes)
 * Sub Counter
 ### [Variables](Variables)
 ### [About](About)
