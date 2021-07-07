@@ -21,6 +21,8 @@ There are 2 new methods available for the Execute C# Code sub-action
 ```csharp
 List<ClipData> GetAllClips();
 List<ClipData> GetClipsForGame(int gameId);
+List<ClipData> GetClipsForUser(int userId);
+List<ClipData> GetClipsForUser(string username);
 ```
 Example Execute C# Code:
 ```csharp
