@@ -8,11 +8,19 @@ Jump to [New Features](#new-features)
 * SLOBS Set Source Visibility has been changed to a state, and will auto update settings
 * Twitch Message sub-actions will now show part of the message to be sent in the sub action list
 * Add new capability to get your clips, this functionality is reserved for Execute C# at the moment, and a basic example will be provided
-*
+* Fixed a crash when editing some reward sub-actions when there are no rewards
+* Add new option to LogicIf, DoAction and C# Run Action, you can now run the action immediately (inline), or queue it so it runs in its set queue
 * Misc fixes/updates
 
 ***
 # New Features
+
+## LogicIf, DoAction, C# RunAction Update
+Before, when using any of these sub-actions, running an action would just run it inline, as if it was just a sub-action.  With this update, a new option has been added to all of these `Run Immediately` which is selected by default.
+
+What this will do, is it will let you re-queue the action, so it can run in the queue thats it's setup to use.  So say you have a logic if that runs in a non-blocking queue, but it will run an action that is normally in a blocking queue.  The default behaviour is, the action will run as-if its in a non-blocking queue because its parent action is.  If you were to uncheck this setting, it would then re-queue the action into its blocking queue, and run from there.
+
+Some side effects from this usage.  For those that use the default, nothing will change.  If you start letting actions be requeued this can cause an out of order running of actions because once its re-queued its essentially completely detached from the action that ran it.  This also means, if there are any actions that follow, they will happen without waiting, also, any changes that the action does to the arguments, won't persist through.
 
 ## Twitch Clips
 You can now retrieve a list of your Twitch clips, and do with them as you wish.  Make a !randomclip command, that'll get your clips and output to chat a random clip, or by way of some HTML magic, have it play in OBS.
