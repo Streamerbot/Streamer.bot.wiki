@@ -9,6 +9,7 @@ Jump to [New Features](#new-features)
 * Twitch Message sub-actions will now show part of the message to be sent in the sub action list
 * Add new capability to get your clips, this functionality is reserved for Execute C# at the moment, and a basic example will be provided
 * Fixed a crash when editing some reward sub-actions when there are no rewards
+* Fix LogicIf when action is deleted, trying to edit will cause it to crash
 * Add new option to LogicIf, DoAction and C# Run Action, you can now run the action immediately (inline), or queue it so it runs in its set queue
 * Misc fixes/updates
 
