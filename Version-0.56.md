@@ -26,6 +26,8 @@ Some side effects from this usage.  For those that use the default, nothing will
 ## Twitch Clips
 You can now retrieve a list of your Twitch clips, and do with them as you wish.  Make a !randomclip command, that'll get your clips and output to chat a random clip, or by way of some HTML magic, have it play in OBS.
 
+A note on the these methods, since they get all clips, I would recommend having some sort of caching mechanism built into your C# code so the apis are not constantly hit if multiple looks are made.  The chances of new clips being added are relatively low, so going this route is preferred.  The examples provided don't do caching, but I'll gladly help with that if desired.
+
 There are 2 new methods available for the Execute C# Code sub-action
 ```csharp
 List<ClipData> GetAllClips();
@@ -53,6 +55,42 @@ public class CPHInline
 
 		// send a message to chat with the random clip
 		CPH.SendMessage($"Random Clip! {randomClip.Title}");
+		CPH.SendMessage($"{randomClip.Url}");
+
+		// set some data in the arguments, for any subaction to use
+		CPH.SetArgument("randomClipTitle", randomClip.Title);
+		CPH.SetArgument("randomClipUrl", randomClip.Url);
+		CPH.SetArgument("randomClipDuration", randomClip.Duration);
+		CPH.SetArgument("randomClipUser", randomClip.CreatorName);
+		CPH.SetArgument("randomClipViewCount", randomClip.ViewCount);
+		CPH.SetArgument("randomClipThumbnailUrl", randomClip.ThumbnailUrl);
+
+		return true;
+	}
+}
+```
+Example code for taking a username from command input
+```csharp
+using System;
+using System.Linq;
+
+public class CPHInline
+{
+	public bool Execute()
+	{
+		var userName = args["rawInput"].ToString();
+
+		// get all clips from twitch, can also get by Game ID
+		var allClips = CPH.GetClipsForUser(userName);
+
+		// if no clips, stop processing anymore actions
+		if (allClips.Count == 0) return false;
+
+		// pick a random clip
+		var randomClip = allClips.OrderBy(c => Guid.NewGuid()).First();
+
+		// send a message to chat with the random clip
+		CPH.SendMessage($"Random Clip for {userName}! {randomClip.Title}");
 		CPH.SendMessage($"{randomClip.Url}");
 
 		// set some data in the arguments, for any subaction to use
