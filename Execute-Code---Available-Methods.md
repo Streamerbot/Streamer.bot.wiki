@@ -196,19 +196,19 @@ List<ClipData> GetClipsForUser(string username);
 ```
 ## ClipData contains the following values
 ```csharp
-string Id
-string Url
-string EmbedUrl
-int BroadcasterId
-string BroadcasterName
-int CreatorId
-string CreatorName
-string VideoId
-string GameId
-string Language
-string Title
-int ViewCount
-DateTime CreatedAt
-string ThumbnailUrl
-float Duration
+string Id;
+string Url;
+string EmbedUrl;
+int BroadcasterId;
+string BroadcasterName;
+int CreatorId;
+string CreatorName;
+string VideoId;
+string GameId;
+string Language;
+string Title;
+int ViewCount;
+DateTime CreatedAt;
+string ThumbnailUrl;
+float Duration;
 ```
