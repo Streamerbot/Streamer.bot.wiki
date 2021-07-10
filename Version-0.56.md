@@ -105,24 +105,21 @@ public class CPHInline
 	}
 }
 ```
-The ClipData class is below
+ClipData contains the following values
 ```csharp
-    public class ClipData
-    {
-        public string Id { get; set; }
-        public string Url { get; set; }
-        public string EmbedUrl { get; set; }
-        public int BroadcasterId { get; set; }
-        public string BroadcasterName { get; set; }
-        public int CreatorId { get; set; }
-        public string CreatorName { get; set; }
-        public string VideoId { get; set; }
-        public string GameId { get; set; }
-        public string Language { get; set; }
-        public string Title { get; set; }
-        public int ViewCount { get; set; }
-        public DateTime CreatedAt { get; set; }
-        public string ThumbnailUrl { get; set; }
-        public float Duration { get; set; }
-    }
+string Id
+string Url
+string EmbedUrl
+int BroadcasterId
+string BroadcasterName
+int CreatorId
+string CreatorName
+string VideoId
+string GameId
+string Language
+string Title
+int ViewCount
+DateTime CreatedAt
+string ThumbnailUrl
+float Duration
 ```
