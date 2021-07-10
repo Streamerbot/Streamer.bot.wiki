@@ -68,4 +68,5 @@ Discard your changes
 ## Examples
 I will provide some samples for folks to use here
 
-* [Roll dice](https://github.com/nate1280/ChannelPointsHandler/wiki/Execute-Code---Example---Roll-Dice)
+* [Roll dice](Execute-Code---Example---Roll-Dice)
+* [Print All Arguments](Execute-Code---Example---Print-All-Arguments)
