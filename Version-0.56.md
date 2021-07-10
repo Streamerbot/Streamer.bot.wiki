@@ -65,6 +65,8 @@ List<ClipData> GetClipsForUser(int userId);
 List<ClipData> GetClipsForUser(string username);
 ```
 Example Execute C# Code:
+**NOTE** You will need to add `C:\WINDOWS\Microsoft.Net\assembly\GAC_MSIL\System.Core\v4.0_4.0.0.0__b77a5c561934e089\System.Core.dll` as a reference
+
 ```csharp
 using System;
 using System.Linq;
