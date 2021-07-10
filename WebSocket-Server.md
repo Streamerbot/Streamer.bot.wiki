@@ -12,8 +12,16 @@ As of [Version 0.52](Version-0.52) the client connecting needs to [subscribe](We
 ## Requests
 See the [Websocket Server - Requests](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Requests) for more details
 
+* Subscribe
+* UnSubscribe
+* GetEvents
 * [GetActions](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Requests#getactions)
 * [DoAction](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Requests#doaction)
+* GetCredits
+* TestCredits
+* ClearCredits
+* GetActiveViewers (0.56)
+
 
 ## Events Emitted
 See the [Websocket Server - Events](https://github.com/nate1280/ChannelPointsHandler/wiki/Websocket-Server---Events) for more details
