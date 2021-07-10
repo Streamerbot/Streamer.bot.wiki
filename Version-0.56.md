@@ -93,7 +93,8 @@ public class CPHInline
 		CPH.SetArgument("randomClipTitle", randomClip.Title);
 		CPH.SetArgument("randomClipUrl", randomClip.Url);
 		CPH.SetArgument("randomClipDuration", randomClip.Duration);
-		CPH.SetArgument("randomClipUser", randomClip.CreatorName);
+		CPH.SetArgument("randomClipBroadcaster",randomClip.BroadcasterName);
+		CPH.SetArgument("randomClipCreator", randomClip.CreatorName);
 		CPH.SetArgument("randomClipViewCount", randomClip.ViewCount);
 		CPH.SetArgument("randomClipThumbnailUrl", randomClip.ThumbnailUrl);
 
@@ -129,7 +130,8 @@ public class CPHInline
 		CPH.SetArgument("randomClipTitle", randomClip.Title);
 		CPH.SetArgument("randomClipUrl", randomClip.Url);
 		CPH.SetArgument("randomClipDuration", randomClip.Duration);
-		CPH.SetArgument("randomClipUser", randomClip.CreatorName);
+		CPH.SetArgument("randomClipBroadcaster",randomClip.BroadcasterName);
+		CPH.SetArgument("randomClipCreator", randomClip.CreatorName);
 		CPH.SetArgument("randomClipViewCount", randomClip.ViewCount);
 		CPH.SetArgument("randomClipThumbnailUrl", randomClip.ThumbnailUrl);
 
