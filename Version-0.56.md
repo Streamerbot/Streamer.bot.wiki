@@ -12,6 +12,7 @@ Jump to [New Features](#new-features)
 * Fix LogicIf when action is deleted, trying to edit will cause it to crash
 * Add new option to LogicIf, DoAction and C# Run Action, you can now run the action immediately (inline), or queue it so it runs in its set queue
 * Update AddTargetInfo sub-action to overwrite values if they already exist, so it can be run multiple times
+* Add new [WebSocket Server Request](Websocket-Server---Requests), `GetActiveViewers`
 * Misc fixes/updates
 
 ***
@@ -23,6 +24,33 @@ Before, when using any of these sub-actions, running an action would just run it
 What this will do, is it will let you re-queue the action, so it can run in the queue thats it's setup to use.  So say you have a logic if that runs in a non-blocking queue, but it will run an action that is normally in a blocking queue.  The default behaviour is, the action will run as-if its in a non-blocking queue because its parent action is.  If you were to uncheck this setting, it would then re-queue the action into its blocking queue, and run from there.
 
 Some side effects from this usage.  For those that use the default, nothing will change.  If you start letting actions be requeued this can cause an out of order running of actions because once its re-queued its essentially completely detached from the action that ran it.  This also means, if there are any actions that follow, they will happen without waiting, also, any changes that the action does to the arguments, won't persist through.
+
+## WebSocket Server Request - GetActiveViewers
+By sending a request to get active viewers, you can retrieve what Streamer.bot shows as an active viewer, this will match what shows up in the user list of the bot's window.
+
+Response
+```json
+{
+    "id": "1",
+    "count": 1,
+    "viewers": [
+        {
+            "id": 0000,
+            "login": "<login>",
+            "display": "<dispaly>",
+            "subscribed": true,
+            "role": "Broadcaster",
+            "groups": [
+                "regulars"
+            ],
+            "channelPointsUsed": 62652,
+            "lastActive": "2021-07-10T09:27:53.8818207-04:00",
+            "exempt": false
+        }
+    ],
+    "status": "ok"
+}
+```
 
 ## Twitch Clips
 You can now retrieve a list of your Twitch clips, and do with them as you wish.  Make a !randomclip command, that'll get your clips and output to chat a random clip, or by way of some HTML magic, have it play in OBS.
