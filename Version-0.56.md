@@ -11,6 +11,7 @@ Jump to [New Features](#new-features)
 * Fixed a crash when editing some reward sub-actions when there are no rewards
 * Fix LogicIf when action is deleted, trying to edit will cause it to crash
 * Add new option to LogicIf, DoAction and C# Run Action, you can now run the action immediately (inline), or queue it so it runs in its set queue
+* Update AddTargetInfo sub-action to overwrite values if they already exist, so it can be run multiple times
 * Misc fixes/updates
 
 ***
