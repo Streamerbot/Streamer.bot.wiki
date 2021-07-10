@@ -187,3 +187,28 @@ void ResumeAllActionQueues(bool clear = false);
 ```csharp
 List<Cheermote> GetCheermotes();
 ```
+## Clip Methods
+```csharp
+List<ClipData> GetAllClips();
+List<ClipData> GetClipsForGame(int gameId);
+List<ClipData> GetClipsForUser(int userId);
+List<ClipData> GetClipsForUser(string username);
+```
+## ClipData contains the following values
+```csharp
+string Id
+string Url
+string EmbedUrl
+int BroadcasterId
+string BroadcasterName
+int CreatorId
+string CreatorName
+string VideoId
+string GameId
+string Language
+string Title
+int ViewCount
+DateTime CreatedAt
+string ThumbnailUrl
+float Duration
+```
