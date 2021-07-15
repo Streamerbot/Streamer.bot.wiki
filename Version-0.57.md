@@ -7,6 +7,7 @@ Jump to [New Features](#new-features)
 * Fix sub-action groupings not being loaded in the proper order, check any you may have setup, they may appear different
 * Fix actions not properly propagating return state
 * Fix deserialization of channel info, its possible for a user's game id to be null (yay?)
+* Only one instance of Streamer.bot can be run
 * Misc fixes/updates
 
 ***
