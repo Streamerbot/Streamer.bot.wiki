@@ -38,3 +38,5 @@ If the weight is left at 0, a random value will be assigned for the weight.
 The working weighted list of actions will be cached first run through, and will be invalidated any time the weight of a sub-action or group is changed, or if a sub-action/group is added or deleted.
 
 Before if you wanted something to have a higher chance of running, the work around was to house it in a separate action and put this in your primary action multiple times, this is no longer needed.
+
+I can give a more technical breakdown of how it works for those that would like to know the inner details.
