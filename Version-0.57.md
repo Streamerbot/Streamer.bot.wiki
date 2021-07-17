@@ -8,6 +8,7 @@ Jump to [New Features](#new-features)
 * Fix actions not properly propagating return state
 * Fix deserialization of channel info, its possible for a user's game id to be null (yay?)
 * Only one instance of Streamer.bot can be run
+* Weights can now be applied to sub-actions when the `Action` is set to `Random`, or the `Group` is set to `Random`
 * Misc fixes/updates
 
 ***
@@ -24,3 +25,16 @@ With audio playback changing.  Before, it use to have its own internal queue tha
 THe option to play immediately has been replaced with finish before continuing, and defaults to true for first load of the sub-actions, and the creation of any new sub-action.
 
 To have the old behaviour, any actions that contain a play audio or play audio from folder sub-action should be placed in a blocking queue, so they will wait appropriately.
+
+## Weighted Values
+You now have the capability to apply weights to sub-actions (and groups if the primary action is set to random).
+
+For the moment, you will apply a weight as a decimal value (`0.5`), weights are a bit different then a raw percentage, altho, it can be treated as such if you don't want it to get move involved in the calculations.
+
+Say you have 4 items, and you want them to be weighted equally for randomness, you can either enter a value of `1`, or `0.25` for each weight, and the underlying code will handle the normalization of this into percentage chances.
+
+If the weight is left at 0, a random value will be assigned for the weight.
+
+The working weighted list of actions will be cached first run through, and will be invalidated any time the weight of a sub-action or group is changed, or if a sub-action/group is added or deleted.
+
+Before if you wanted something to have a higher chance of running, the work around was to house it in a separate action and put this in your primary action multiple times, this is no longer needed.
