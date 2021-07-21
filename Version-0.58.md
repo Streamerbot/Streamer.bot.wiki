@@ -7,6 +7,7 @@ Jump to [New Features](#new-features)
 * Add new option to Commands, Ignore Bot Account, which will ignore the command if it's coming from your setup bot account
 * Update permissions for Commands
 * Updated Twitch Timeout sub-action, Exclude Moderators now applies to Redeemer option
+* Add new Execute C# functions
 * Misc fixes/updates
 
 ***
@@ -21,3 +22,15 @@ Added a new Grant Type, this can be Allow, or Deny, which will alter how the per
 Allow is the default behaviour, and if both permission lists are empty, then anyone can use the command.  If either permission list has a group, or a user in it, then the user must be in the group, or in the explicit user list to be able to use the command.
 
 Deny is a new option, if this is selected, and both permission lists are empty, then everyone is denied from using the command.  If either permission list has a group or a user in it, and the user trying to activate the command exists in the group, or user list, then they will not be allowed to use the command.
+
+## New Execute C# Functions
+Added a few functions to deal with adding/removing users from groups
+
+```csharp
+bool UserInGroup(int userId, string groupName);
+bool UserInGroup(string userName, string groupName);
+bool AddUserToGroup(int userId, string groupName);
+bool AddUserToGroup(string userName, string groupName);
+bool RemoveUserFromGroup(int userId, string groupName);
+bool RemoveUserFromGroup(string userName, string groupName);
+```
