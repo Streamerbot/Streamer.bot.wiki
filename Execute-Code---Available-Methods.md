@@ -212,3 +212,15 @@ DateTime CreatedAt;
 string ThumbnailUrl;
 float Duration;
 ```
+
+## Available as of 0.58
+
+## For Groups:
+```csharp
+bool UserInGroup(int userId, string groupName);
+bool UserInGroup(string userName, string groupName);
+bool AddUserToGroup(int userId, string groupName);
+bool AddUserToGroup(string userName, string groupName);
+bool RemoveUserFromGroup(int userId, string groupName);
+bool RemoveUserFromGroup(string userName, string groupName);
+```
