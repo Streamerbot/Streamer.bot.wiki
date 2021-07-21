@@ -5,6 +5,7 @@ Jump to [New Features](#new-features)
 * 5xx errors from Twitch API were not being handled properly, causing a crash, they should be handled now
 * FirstWords are now cached, so on a bot restart/crash they won't happen again, this is setup the same way as credits and the reset duration can be configured
 * Add new option to Commands, Ignore Bot Account, which will ignore the command if it's coming from your setup bot account
+* Update permissions for Commands
 * Misc fixes/updates
 
 ***
@@ -12,3 +13,10 @@ Jump to [New Features](#new-features)
 
 ## New Random Number Sub-Action
 You can use this sub-action to get a random number between 2 values which will put `%randomNumber%` as a new variable, or the next float value which will put `%randomFloat%` and `%randomPercent%` in the arguments.
+
+## Command Permissions
+Added a new Grant Type, this can be Allow, or Deny, which will alter how the permission lists work.
+
+Allow is the default behaviour, and if both permission lists are empty, then anyone can use the command.  If either permission list has a group, or a user in it, then the user must be in the group, or in the explicit user list to be able to use the command.
+
+Deny is a new option, if this is selected, and both permission lists are empty, then everyone is denied from using the command.  If either permission list has a group or a user in it, and the user trying to activate the command exists in the group, or user list, then they will not be allowed to use the command.
