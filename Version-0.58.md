@@ -10,7 +10,8 @@ Jump to [New Features](#new-features)
 * Updated Twitch Timeout sub-action, Exclude Moderators now applies to Redeemer option
 * Add new Execute C# functions
 * Added a missing scope for twitch bot account, this will require a re-authorization
-* Fix Set Global not working when you try to set a specific value
+* Fix Set Global sub-action not working when you try to set a specific value
+* Add a `Default Value` option to Get Global sub-action
 * Misc fixes/updates
 
 ***
@@ -37,3 +38,10 @@ bool AddUserToGroup(string userName, string groupName);
 bool RemoveUserFromGroup(int userId, string groupName);
 bool RemoveUserFromGroup(string userName, string groupName);
 ```
+
+## GetGloabl Default Value
+Added in the ability to specify a default value for Get Global sub-action.
+
+When this is not set, it will behave as it has in past versions.
+
+If there is a default value set, and the variable is not found, it will return this value, as well as set the variable to this value
