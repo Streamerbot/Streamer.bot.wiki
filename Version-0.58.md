@@ -12,6 +12,7 @@ Jump to [New Features](#new-features)
 * Added a missing scope for twitch bot account, this will require a re-authorization
 * Fix Set Global sub-action not working when you try to set a specific value
 * Add a `Default Value` option to Get Global sub-action
+* Fix Set Time State sub-action, not being able to select a timer
 * Misc fixes/updates
 
 ***
