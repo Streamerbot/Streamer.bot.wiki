@@ -30,8 +30,8 @@
 * [Settings](Speech-to-Text#settings)
 * [Log](Speech-to-Text#log)
 ### [Twitch](Twitch)
-* Polls
-* Predictions
+* [Polls](twitch-polls)
+* [Predictions](twitch-predictions)
 ### [Servers/Clients](Servers--and-Clients)
 * [WebSocket Server](Websocket-Server)
 * [HTTP Server](HTTP-Server)
