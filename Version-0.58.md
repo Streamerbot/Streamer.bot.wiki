@@ -10,6 +10,7 @@ Jump to [New Features](#new-features)
 * Updated Twitch Timeout sub-action, Exclude Moderators now applies to Redeemer option
 * Add new Execute C# functions
 * Added a missing scope for twitch bot account, this will require a re-authorization
+* Fix Set Global not working when you try to set a specific value
 * Misc fixes/updates
 
 ***
