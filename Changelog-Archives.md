@@ -1,5 +1,8 @@
 # Changelog for older versions
 
+* [Version 0.44](Version-0.44) (2021/05/06)
+* [Version 0.43](Version-0.43) (2021/05/05)
+* [Version 0.42](Version-0.42) (2021/05/02)
 * [Version 0.41](Version-0.41) (2021/05/02)
 * [Version 0.40](Version-0.40) (2021/04/12)
 * [Version 0.39](Version-0.39) (2021/04/11)
