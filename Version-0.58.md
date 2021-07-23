@@ -6,7 +6,7 @@ Jump to [New Features](#new-features)
 * 5xx errors from Twitch API were not being handled properly, causing a crash, they should be handled now
 * FirstWords are now cached, so on a bot restart/crash they won't happen again, this is setup the same way as credits and the reset duration can be configured
 * Add new option to Commands, Ignore Bot Account, which will ignore the command if it's coming from your setup bot account
-* Update permissions for Commands
+* Update permissions for Commands, groups and user permissions can be combined now. Also added a grant type for allow/deny
 * Updated Twitch Timeout sub-action, Exclude Moderators now applies to Redeemer option
 * Add new Execute C# functions
 * Added a missing scope for twitch bot account, this will require a re-authorization
