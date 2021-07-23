@@ -8,7 +8,7 @@ Jump to [New Features](#new-features)
 * Add new option to Commands, Ignore Bot Account, which will ignore the command if it's coming from your setup bot account
 * Update permissions for Commands, groups and user permissions can be combined now. Also added a grant type for allow/deny
 * Updated Twitch Timeout sub-action, Exclude Moderators now applies to Redeemer option
-* Add new Execute C# functions
+* Add new Execute C# functions for adding users to groups
 * Added a missing scope for twitch bot account, this will require a re-authorization
 * Fix Set Global sub-action not working when you try to set a specific value
 * Add a `Default Value` option to Get Global sub-action
