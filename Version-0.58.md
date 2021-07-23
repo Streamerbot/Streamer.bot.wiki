@@ -13,7 +13,7 @@ Jump to [New Features](#new-features)
 * Fix Set Global sub-action not working when you try to set a specific value
 * Add a `Default Value` option to Get Global sub-action
 * Fix Set Time State sub-action, not being able to select a timer
-* Fix a potential crash when deleting a reward with an action attached, then deleting that action afterwards
+* Fix a potential crash when deleting a reward with an action attached, then renaming that action afterwards
 * Misc fixes/updates
 
 ***
