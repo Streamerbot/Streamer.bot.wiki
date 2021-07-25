@@ -1,6 +1,6 @@
 Jump to [New Features](#new-features)
 
-* Fix how twith authorization happens, it now forces an authorize each time instead of only the first time, so you can easily switch accounts
+* Fix how Twitch authorization happens, it now forces an authorize each time instead of only the first time, so you can easily switch accounts
 * Fix for 3rd party emotes not being handled correctly for /me actions
 * Add new sub-action to put a random number in the arguments
 * 5xx errors from Twitch API were not being handled properly, causing a crash, they should be handled now
