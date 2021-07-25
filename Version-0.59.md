@@ -2,6 +2,7 @@ Jump to [New Features](#new-features)
 
 * Add new HTTP Get method to reset FirstWords cache
 * Add new methods to Execute C# to reset Credits and FirstWords
+* Remove broadcaster account from top channel point users in GetCredits
 
 ***
 # New Features
