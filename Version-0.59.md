@@ -10,12 +10,16 @@ Jump to [New Features](#new-features)
 * Fix `CPH.PauseReward`, `CPH.UnPauseReward` and the sub-action for this, was calling enable not pause
 * Update commands, specifically Starts With, it now adds a space when it checks, so it treats it like an argument based, instead of `!test` matching both `!test` and `!test123`
 * Add new right click menu item on rewards, to copy the reward id, for use in C# code
+* Add ability to create custom websocket servers
 
 ***
 # New Features
 
 ## HTTP Server
 I've added a new GET method, ClearFirstWordsCache, this will reset your first words cache
+
+## Custom Websocket Server
+Create a custom websocket server to have complete control over what gets sent
 
 ## Execute C# Code
 I've gone ahead and added 2 new methods to the C# code that will let you reset the credits and the first words cache.
