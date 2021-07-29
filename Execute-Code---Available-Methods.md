@@ -224,3 +224,15 @@ bool AddUserToGroup(string userName, string groupName);
 bool RemoveUserFromGroup(int userId, string groupName);
 bool RemoveUserFromGroup(string userName, string groupName);
 ```
+
+## Available as of 0.59
+```csharp
+void ObsHideSourcesFilters(string scene, string source, int connection = 0);
+void ObsHideScenesFilters(string scene, int connection = 0);
+void WebsocketCustomServerStart(int connection = 0);
+void WebsocketCustomServerStop(int connection = 0);
+bool WebsocketCustomServerIsListening(int connection = 0);
+void WebsocketCustomServerCloseAllSessions(int connection = 0);
+void WebsocketCustomServerCloseSession(string sessionId, int connection = 0);
+void WebsocketCustomServerBroadcast(string data, string sessionId, int connection = 0);
+```
