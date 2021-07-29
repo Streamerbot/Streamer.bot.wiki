@@ -226,9 +226,16 @@ bool RemoveUserFromGroup(string userName, string groupName);
 ```
 
 ## Available as of 0.59
+## For Groups:
+```csharp
+```
+## For OBS:
 ```csharp
 void ObsHideSourcesFilters(string scene, string source, int connection = 0);
 void ObsHideScenesFilters(string scene, int connection = 0);
+```
+## For Custom Websocket Servers:
+```csharp
 void WebsocketCustomServerStart(int connection = 0);
 void WebsocketCustomServerStop(int connection = 0);
 bool WebsocketCustomServerIsListening(int connection = 0);
