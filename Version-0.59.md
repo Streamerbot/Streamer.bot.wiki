@@ -22,7 +22,7 @@ I've added a new GET method, ClearFirstWordsCache, this will reset your first wo
 ## Custom Websocket Server
 Create a custom websocket server to have complete control over what gets sent
 
-Arguments available are `%sessionId%`, `%ip%` on all events, and `%data%` for the message event
+Arguments available are `%sessionId%`, `%ip%` on all events, and `%data%` for the message event.  `%data%` will always be passed as a string.
 
 ## Execute C# Code
 I've gone ahead and added 2 new methods to the C# code that will let you reset the credits and the first words cache.
