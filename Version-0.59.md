@@ -10,7 +10,8 @@ Jump to [New Features](#new-features)
 * Fix `CPH.PauseReward`, `CPH.UnPauseReward` and the sub-action for this, was calling enable not pause
 * Update commands, specifically Starts With, it now adds a space when it checks, so it treats it like an argument based, instead of `!test` matching both `!test` and `!test123`
 * Add new right click menu item on rewards, to copy the reward id, for use in C# code
-* Add ability to create custom websocket servers
+* Add ability to create custom websocket servers (supported solely by C#)
+* Fix permissions for Commands, small logic error
 
 ***
 # New Features
