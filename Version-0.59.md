@@ -25,15 +25,20 @@ Create a custom websocket server to have complete control over what gets sent
 ## Execute C# Code
 I've gone ahead and added 2 new methods to the C# code that will let you reset the credits and the first words cache.
 
-Added 2 more methods to hide filters on source/scenes, to mirror the sub-action that exists for these.
-
-Also added a handful of new methods to support custom websocket servers.
-
 ```csharp
 void ResetCredits();
 void ResetFirstWords();
+```
+
+Added 2 more methods to hide filters on source/scenes, to mirror the sub-action that exists for these.
+
+```csharp
 void ObsHideSourcesFilters(string scene, string source, int connection = 0);
 void ObsHideScenesFilters(string scene, int connection = 0);
+```
+
+Also added a handful of new methods to support custom websocket servers.
+```csharp
 void WebsocketCustomServerStart(int connection = 0);
 void WebsocketCustomServerStop(int connection = 0);
 bool WebsocketCustomServerIsListening(int connection = 0);
