@@ -226,8 +226,10 @@ bool RemoveUserFromGroup(string userName, string groupName);
 ```
 
 ## Available as of 0.59
-## For Groups:
+
 ```csharp
+void ResetCredits();
+void ResetFirstWords();
 ```
 ## For OBS:
 ```csharp
