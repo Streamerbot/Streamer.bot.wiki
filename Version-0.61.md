@@ -21,7 +21,7 @@ Jump to [New Features](#new-features)
 # New Features
 
 ## Sub-Actions
-As an experiment, I am adding new custom menu item to trigger certain events.  At this moment, this only applies to Execute C# Code, there are 2 new menu items to Compile, and Unload.
+As an experiment, I am adding new custom menu item to run certain methods contained within a sub-action.  At this moment, this only applies to Execute C# Code, there are 2 new menu items to Compile, and Unload; which will trigger a compile and init of the code, or it will fully unload/dispose of the code (like what happens in a shutdown)
 
 ## Execute C# Code
 There is a new option for a delayed start, as well as an option to run a method on a UI thread.  The reason for this addition is, you're able to us WinForms and create fully backed UI code.  But to do this, anything WinForm related **MUST** originate from a UI thread.  This usage is fairly advanced, so if you're in a position to do this, then you'll understand more.
