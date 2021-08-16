@@ -245,3 +245,17 @@ void WebsocketCustomServerCloseAllSessions(int connection = 0);
 void WebsocketCustomServerCloseSession(string sessionId, int connection = 0);
 void WebsocketCustomServerBroadcast(string data, string sessionId, int connection = 0);
 ```
+
+## Available as of 0.61
+
+```csharp
+void DisableAction(string actionName);
+void EnableAction(string actionName);
+```
+
+## For Twitch Polls
+```csharp
+bool TwitchPollCreate(string title, List<string> choices, int duration, int bitsPerVote = 0, int channelPointsPerVote = 0);
+void TwitchPollTerminate(string pollId);
+void TwitchPollArchive(string pollId);
+```
