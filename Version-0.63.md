@@ -6,9 +6,10 @@ Some fixes/changes
 * All settings and cache files are now in there own data folder
 * Change what modules are merged
 * Tweak finding references for Execute C# code
+* Fix delete key not removing references properly in Execute C# Code sub-action
 
 ## Logs and Settings
-When starting Stramer.bot without a logs or data folder, it will auto-create these folders, and move any existing logs and settings into this folder for you, and carry on like normal.
+When starting Streamer.bot without a logs or data folder, it will auto-create these folders, and move any existing logs and settings into this folder for you, and carry on like normal.
 
 ## EXE Changes
 You'll notice that the archive is a bit large, and contains more files now.  I've decided to split all System/Microsoft libraries out of the merge and will now be alongside the application.  I'm hoping that this might reduce the number of false positives in anti-malware applications.
