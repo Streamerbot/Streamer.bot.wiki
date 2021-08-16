@@ -73,3 +73,6 @@ This will provide a credits data but with dummy data filled in so you can do tes
 
 ## /ClearCredits (GET)
 This will clear the credits, and return a 204 No Content response
+
+## /ClearFirstWordsCache (GET)
+This will clear the first words cache, and return a 204 No Content response
