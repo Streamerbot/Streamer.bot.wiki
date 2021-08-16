@@ -1,5 +1,11 @@
 # Changelog for older versions
 
+* [Streamer.bot 0.55](Version-0.55) (2021/06/20)
+* [Streamer.bot 0.54](Version-0.54) (2021/06/19)
+* [Streamer.bot 0.53](Version-0.53) (2021/06/18)
+* [Streamer.bot 0.52](Version-0.52) (2021/06/18)
+* [Streamer.bot 0.51](Version-0.51) (2021/06/16)
+* [Streamer.bot 0.50](Version-0.50) (2021/06/16)
 * [Version 0.44](Version-0.44) (2021/05/06)
 * [Version 0.43](Version-0.43) (2021/05/05)
 * [Version 0.42](Version-0.42) (2021/05/02)
