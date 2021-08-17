@@ -9,6 +9,7 @@ Some fixes/changes
 * Fix delete key not removing references properly in Execute C# Code sub-action
 * Fix OBS/SLOBS visibility state not setting a default state, which could lead to a crash
 * Commands became unusable after editing a command, woops
+* Added 2 new scopes, to create clips, and to manage your broadcast (udpate title, set game, etc)  The app will notify you that you'll need to re-auth
 * New app icon
 
 ## StreamDeck
