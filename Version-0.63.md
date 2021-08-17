@@ -8,6 +8,11 @@ Some fixes/changes
 * Tweak finding references for Execute C# code
 * Fix delete key not removing references properly in Execute C# Code sub-action
 
+## StreamDeck
+Was tinkering around with StreamDeck plugins and managed to get a basic one working, you can create a new button and give it an action.  My experience with writing these plugins is very limited, so this version may not advance very far, but hopefully a more advanced one may eventually takes its place.
+
+[StreamDeck Streamer.bot](https://github.com/nate1280/streamdeck-Streamer.bot)
+
 ## Logs and Settings
 When starting Streamer.bot without a logs or data folder, it will auto-create these folders, and move any existing logs and settings into this folder for you, and carry on like normal.
 
