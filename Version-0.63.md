@@ -8,6 +8,7 @@ Some fixes/changes
 * Tweak finding references for Execute C# code
 * Fix delete key not removing references properly in Execute C# Code sub-action
 * Fix OBS/SLOBS visibility state not setting a default state, which could lead to a crash
+* Commands became unusable after editing a command, woops
 * New app icon
 
 ## StreamDeck
