@@ -7,6 +7,7 @@ Some fixes/changes
 * Change what modules are merged
 * Tweak finding references for Execute C# code
 * Fix delete key not removing references properly in Execute C# Code sub-action
+* New app icon
 
 ## StreamDeck
 Was tinkering around with StreamDeck plugins and managed to get a basic one working, you can create a new button and give it an action.  My experience with writing these plugins is very limited, so this version may not advance very far, but hopefully a more advanced one may eventually takes its place.
