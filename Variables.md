@@ -182,9 +182,12 @@ To use a variable bookend the variable name with a % symbol on either end
 
 `merchandiseImageEscaped` URL to the image of the product with escaped characters
 
+## Polls
 
+[Polls](twitch-polls)
 
+## Predictions
 
-
+[Predictions](twitch-predictions)
 
 *More to be added soon
