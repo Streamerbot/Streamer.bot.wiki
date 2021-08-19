@@ -1,4 +1,4 @@
-![General Settings](https://user-images.githubusercontent.com/83528540/119610550-52de4b00-bdf1-11eb-9cfb-c2c3c44072ba.png)
+![Settings General](https://user-images.githubusercontent.com/83528540/130132575-9efb23f4-d56f-4c6f-ba21-985ccefda2e9.png)
 
 ## Action Queues
 
