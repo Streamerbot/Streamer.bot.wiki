@@ -7,3 +7,5 @@ As a follow up, there are channels within the nook to seek help/support, and als
 If you would like to help build this wiki with information, please get in contact with me on Discord 😃 
 
 There is a [StreamDeck plugin](https://github.com/nate1280/streamdeck-Streamer.bot) available to integrate it with your Elgato StreamDeck, as well as a TouchPortal plugin.
+
+I appreciate all the support everyone gives and using this software.  It's never required, I have setup a [Patreon](https://www.patreon.com/nate1280) if you wanted to.
