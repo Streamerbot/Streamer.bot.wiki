@@ -4,6 +4,8 @@ Adding at least one connection will allow you to control your OBS either through
 
 ![OBS](https://user-images.githubusercontent.com/83528540/130131458-9b9cae70-0806-463d-bcca-3f9e1379995c.png)
 
+Once configured, connected OBS sessions will report their status on this screen
+
 
 ***
 
@@ -22,9 +24,6 @@ Connections can be configured to `Auto Connect on Startup`, and to `Reconnect on
 
 ***
 
-Once configured, connected OBS sessions will report their status on this screen
-
-![OBS](https://user-images.githubusercontent.com/83528540/119573955-e2add600-bdac-11eb-9a2f-2062a287ad03.png)
 
 > OBS Information
 
