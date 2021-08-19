@@ -12,6 +12,8 @@ Some fixes/changes
 * Added 2 new scopes, to create clips, and to manage your broadcast (udpate title, set game, etc)  The app will notify you that you'll need to re-auth
 * Added new Action Added/Updated/Deleted events, mostly to better support StreamDeck plugin
 * Misc fixes/etc that I've probably forgot
+* Add top/bottom move otpions for moving sub-actions
+* Fix creating rewards not having action assigned if one was chosen
 * New app icon
 
 ## StreamDeck
