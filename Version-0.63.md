@@ -2,8 +2,8 @@ Visit [Streamer.bot 0.61](Version-0.61) and [Streamer.bot 0.62](Version-0.62) to
 
 Some fixes/changes
 
-* Log files have been moved to there own logs folder
-* All settings and cache files are now in there own data folder
+* Log files have been moved to their own logs folder
+* All settings and cache files are now in their own data folder
 * Change what modules are merged
 * Tweak finding references for Execute C# code
 * Fix delete key not removing references properly in Execute C# Code sub-action
