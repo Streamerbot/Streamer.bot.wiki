@@ -42,7 +42,7 @@
 * [StreamLabs](Settings---Streamlabs)
 * [StreamElements](Settings---StreamElements)
 * [Groups](Settings---Groups)
-* Events
+* [Events](Events)
 * File Watcher
 * [Timed Actions](Setting---Timed-Actions)
 * [Pyramids](Settings---Pyramids)
