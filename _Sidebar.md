@@ -10,6 +10,7 @@
 * [Streamer.bot 0.56](Version-0.56)
 * [Archives](Changelog-Archives)
 ### [Actions](Actions)
+* [Import / Export](Actions---Importing-and-Exporting)
 ### [Sub-Actions](Sub-Actions)
 * [Main](Sub-Actions#main)
 * [C#](Sub-Actions#c)
