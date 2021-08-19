@@ -40,7 +40,6 @@
 * [General](Settings---General)
 * [Twitch Accounts](Settings---Twitch-Accounts)
 * [StreamLabs](Settings---Streamlabs)
-* [Streamlabs](Streamlabs)
 * [Groups](Settings---Groups)
 * Events
 * File Watcher
