@@ -1,5 +1,4 @@
-
-![Commands](https://user-images.githubusercontent.com/83528540/119634243-7a8ddd00-be0a-11eb-8db7-e1e0fd753474.png)
+![commands](https://user-images.githubusercontent.com/83528540/130132084-36c66bf5-3af1-4321-ba34-f068cc249958.png)
 
 This page is to view and define chat commands you want CPH to watch for and the actions each should perform. 
 
@@ -9,7 +8,7 @@ Existing commands can be edited by double-clicking on the command
 
 To add a new command, right-click in the empty space and choose `Add`
 
-![New Command](https://user-images.githubusercontent.com/83528540/119635026-30592b80-be0b-11eb-99fd-c163f8c15ac8.png)
+![editCommand](https://user-images.githubusercontent.com/83528540/130132197-d304266b-7b59-4eb2-983f-a50f30a5443e.png)
 
 > Command
 
