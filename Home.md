@@ -7,7 +7,7 @@ As a follow up, there are channels within the Stremer.bot discord to seek help/s
 If you would like to help build this wiki with information, please get in contact with me on Discord 😃 
 
 ## Plugins
-There is a [StreamDeck plugin](https://github.com/nate1280/streamdeck-Streamer.bot) available to integrate it with your Elgato StreamDeck, as well as a TouchPortal plugin (working on getting a link for this, stay tuned)
+There is a [StreamDeck plugin](https://github.com/nate1280/streamdeck-Streamer.bot) available to integrate it with your Elgato StreamDeck, as well as a [TouchPortal plugin](https://www.christophecvb.com/touch-portal/plugins/streamer-bot)
 
 Also available is a [Voice Attack](https://github.com/nate1280/voiceattack-Streamer.bot) plugin.
 
