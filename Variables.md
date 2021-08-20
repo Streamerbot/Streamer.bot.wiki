@@ -16,6 +16,8 @@ To use a variable bookend the variable name with a % symbol on either end
 
 `rawInputEscaped` same as `rawInput` but with escaped characters for URL encoding
 
+*`randomLine#` [Used in conjunction with `Read Random Line from File` Sub-Action] Reads a line from a given source file, 0 is the first index, then 1, 2 3 etc for each concurrent use within the same action
+
 ***
 
 ## Chat Message & Cheers
