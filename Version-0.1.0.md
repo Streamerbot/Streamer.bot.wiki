@@ -5,9 +5,11 @@ This has been over a year in the making, and its now available for anyone to use
 
 I hope it helps elevate your stream 😄 
 
+Just as a quick note, I expect there to be bugs, please do report them so I can get them fixed!
+
 Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62) and [Streamer.bot 0.63](Version-0.63) to see all the shiny new features and updates.
 
-Some fixes/changes
+## Some fixes/changes
 
 * Fix SetActiveScene not parsing variables
 
