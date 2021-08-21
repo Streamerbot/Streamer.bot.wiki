@@ -1,5 +1,6 @@
 ### [Home](https://github.com/Streamerbot/Streamer.bot/wiki)
 ### Changelogs
+* [Streamer.bot 0.1.1](Version-0.1.1) (**WIP**)
 * [Streamer.bot 0.1.0](Version-0.1.0) (**current**)
 * [Streamer.bot 0.63](Version-0.63)
 * [Streamer.bot 0.62](Version-0.62)
