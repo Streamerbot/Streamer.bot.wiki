@@ -14,6 +14,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Some fixes surrounding OBS Websocket and authentication states (still some quirks)
 * Add a Name property to OBS Raw to help differentiate them
 * Remember collapsed sub-action groups
+* Fix a crash when adding a Speech To Text command when it is not listening
 
 Join the [Discord](#) if you have any questions, would like to share what you've created, or or would like to lend a hand!
 
