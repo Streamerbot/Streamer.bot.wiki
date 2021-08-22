@@ -13,4 +13,4 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62) and [
 
 * Fix SetActiveScene not parsing variables
 
-Join the [Discord](#) if you have any questions, would like to share what you've created, or or would like to lend a hand!
+Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
