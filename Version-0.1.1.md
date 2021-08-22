@@ -11,7 +11,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix not being able to add SLOBS Get Current scene sub-action
 * Some UI QOL improvements, both the main and settings tabs are re-orderable, and can hide unused tabs
 * Save button gives an indication something is happening
-* Some fixes surrounding OBS Websocket and authentication states
+* Some fixes surrounding OBS Websocket and authentication states (still some quirks)
 * Add a Name property to OBS Raw to help differentiate them
 * Remember collapsed sub-action groups
 * Fix duplicating sub-action within a group
