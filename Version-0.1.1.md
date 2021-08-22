@@ -18,7 +18,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix a potential crash when retrieving paginated data from Twitch API
 * Add column to Channel Reward to indicated if we own the reward
 
-Join the [Discord](#) if you have any questions, would like to share what you've created, or or would like to lend a hand!
+Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
 
 ## OBS Raw
 I have gone through and updated how OBS Raw behaves, previously it would only return if the status of the call was a success or not.  Now, it will take all the JSON values returned and add them onto the argument list in the form of `obsRaw.{path}`, so `status` is now in `obsRaw.status`, so you can check this if the call was successful or not.  The values that are put on the arguments are dynamic and depend on what you are sending.
