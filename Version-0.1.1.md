@@ -10,6 +10,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Update OBS Raw
 * Fix not being able to add SLOBS Get Current scene sub-action
 * Some UI QOL improvements, both the main and settings tabs are re-orderable, and can hide unused tabs
+* Save button gives an indication something is happening
 
 Join the [Discord](#) if you have any questions, would like to share what you've created, or or would like to lend a hand!
 
