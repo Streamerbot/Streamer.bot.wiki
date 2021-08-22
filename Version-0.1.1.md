@@ -15,6 +15,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Add a Name property to OBS Raw to help differentiate them
 * Remember collapsed sub-action groups
 * Fix a crash when adding a Speech To Text command when it is not listening
+* Fix a potential crash when retrieving paginated data from Twitch API
 
 Join the [Discord](#) if you have any questions, would like to share what you've created, or or would like to lend a hand!
 
