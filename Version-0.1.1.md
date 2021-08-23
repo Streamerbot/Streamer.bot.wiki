@@ -23,6 +23,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix set queue pause state not having a default state when adding the sub-action
 * Fix importing actions causing all groups to become expanded, and slow updating of adding the actions
 * Enable and fix Twitch Host event
+* Fix pausing a queue, if it had actions queued, they still ran, seems I missed a scenario
 * Misc fixes/cleanup
 
 Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
