@@ -22,6 +22,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix Streamlabs typo, was firing the wrong event for the generic donation action
 * Fix set queue pause state not having a default state when adding the sub-action
 * Fix importing actions causing all groups to become expanded, and slow updating of adding the actions
+* Enable and fix Twitch Host event
 * Misc fixes/cleanup
 
 Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
@@ -32,3 +33,8 @@ I have gone through and updated how OBS Raw behaves, previously it would only re
 A note, array will be added as `obsRaw.data.value[0].id` for example.
 
 If you are using OBS Raw through C#, you will be given back the JSON as a string, so you can use a JObject.Parse() to convert it to something usable in your code.
+
+** Twitch Hosts
+Seems as tho this event was "broken", so, went through, fixed it up, and re-enabled it.  One note, viewer count according to Twitch's own references should be available, but what it says should happen doesn't.
+
+The event does provide a `%viewers%` variable, which is best guess accurate, utilizing an API call to retrieve information.
