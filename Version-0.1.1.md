@@ -21,6 +21,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Add Collapse/Expand all to context menu for actions
 * Fix Streamlabs typo, was firing the wrong event for the generic donation action
 * Fix set queue pause state not having a default state when adding the sub-action
+* Fix importing actions causing all groups to become expanded, and slow updating of adding the actions
 * Misc fixes/cleanup
 
 Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
