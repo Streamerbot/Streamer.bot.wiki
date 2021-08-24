@@ -35,6 +35,8 @@ A note, array will be added as `obsRaw.data.value[0].id` for example.
 
 If you are using OBS Raw through C#, you will be given back the JSON as a string, so you can use a JObject.Parse() to convert it to something usable in your code.
 
+### Variable Replacement
+
 You can also use variables in OBS Raw.  TO use variables, just add the variable inbetween quotes for your json property
 
 Example:
