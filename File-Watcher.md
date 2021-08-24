@@ -1,6 +1,6 @@
 With the File Watcher option you can have an action react to:
 
-THe action specified will get the following variables:
+The action specified will get the following variables:
 
 Variable | Description
 ---------|------------
