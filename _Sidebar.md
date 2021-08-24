@@ -52,4 +52,5 @@
 * [Quotes](Quotes)
 * Sub Counter
 ### [Variables](Variables)
+* [Target Info](Variables#add-target-info)
 ### [About](About)
