@@ -26,6 +26,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix pausing a queue, if it had actions queued, they still ran, seems I missed a scenario
 * No longer allow empty named actions ;)
 * Add enabled toggle to action dialog, for enabling/disabling actions
+* Creating a new timer did not have the repeat option checked, as it says in the description
 * Misc fixes/cleanup
 
 Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
