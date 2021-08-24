@@ -48,6 +48,21 @@ Variable | Description
 `followUserName` | The user's login name
 `followUserId` | The user's twitch id
 
+## Random Number
+
+If you pick a random number between 2 values, you will get the following variables
+
+Variable | Description
+---------|------------
+`randomNumber` | Random number
+
+If you pick next float, you will get the following
+
+Variable | Description
+---------|------------
+`randomFloat` | A floating point number between 0 and 1
+`randomPercent` | The floating point number represented as a percentage
+
 ***
 
 ## Chat Message & Cheers
