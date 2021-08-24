@@ -9,7 +9,7 @@ Variable | Description
 `%poll.DurationRemaining%` | How much longer the poll has left, in seconds
 `%poll.choices.count%` | The number of choices
 
-Choices available
+### Choices available
 
 Variable | Description
 ---------|------------
