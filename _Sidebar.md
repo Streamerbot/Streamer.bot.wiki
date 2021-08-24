@@ -47,6 +47,7 @@
 * [Events](Events)
 * [File Watcher](File-Watcher)
 * [Timed Actions](Setting---Timed-Actions)
+* Credits
 * [Pyramids](Settings---Pyramids)
 * [Quotes](Quotes)
 * Sub Counter
