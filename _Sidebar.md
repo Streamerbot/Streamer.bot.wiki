@@ -45,7 +45,7 @@
 * [StreamElements](Settings---StreamElements)
 * [Groups](Settings---Groups)
 * [Events](Events)
-* File Watcher
+* [File Watcher](File-Watcher)
 * [Timed Actions](Setting---Timed-Actions)
 * [Pyramids](Settings---Pyramids)
 * [Quotes](Quotes)
