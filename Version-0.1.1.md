@@ -17,7 +17,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix a crash when adding a Speech To Text command when it is not listening
 * Fix a potential crash when retrieving paginated data from Twitch API
 * Add column to Channel Reward to indicated if we own the reward
-* Update OBS and SLOBS set GDI text to suppot `\n`
+* Update OBS and SLOBS set GDI text to support multi-line text entry
 * Add Collapse/Expand all to context menu for actions
 * Fix Streamlabs typo, was firing the wrong event for the generic donation action
 * Fix set queue pause state not having a default state when adding the sub-action
