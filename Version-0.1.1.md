@@ -29,7 +29,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix an issue with WebsocketSend in C# not actually sending data
 * Creating a new timer did not have the repeat option checked, as it says in the description
 * Founder badge was not being associated to a user as being subscribed
-* Add `%userSubscribed%` to action arguments
+* Add `%isSubscribed%`, `%isModerator%`, `%isVip%` to action arguments
 * Misc fixes/cleanup
 
 Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
