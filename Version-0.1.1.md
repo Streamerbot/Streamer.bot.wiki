@@ -35,7 +35,7 @@ A note, array will be added as `obsRaw.data.value[0].id` for example.
 
 If you are using OBS Raw through C#, you will be given back the JSON as a string, so you can use a JObject.Parse() to convert it to something usable in your code.
 
-** Twitch Hosts
+## Twitch Hosts
 Seems as tho this event was "broken", so, went through, fixed it up, and re-enabled it.  One note, viewer count according to Twitch's own references should be available, but what it says should happen doesn't.
 
 The event does provide a `%viewers%` variable, which is best guess accurate, utilizing an API call to retrieve information.
