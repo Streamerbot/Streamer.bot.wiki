@@ -24,6 +24,8 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Fix importing actions causing all groups to become expanded, and slow updating of adding the actions
 * Enable and fix Twitch Host event
 * Fix pausing a queue, if it had actions queued, they still ran, seems I missed a scenario
+* No longer allow empty named actions ;)
+* Add enabled toggle to action dialog, for enabling/disabling actions
 * Misc fixes/cleanup
 
 Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
