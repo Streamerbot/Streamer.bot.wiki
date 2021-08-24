@@ -53,4 +53,10 @@
 * Sub Counter
 ### [Variables](Variables)
 * [Target Info](Variables#add-target-info)
+* [Follow Age](Variables#add-follow-age)
+* [Random Number](Variables#random-number)
+* [Messages](Variables#chat-message--cheers)
+* [Subscriptions](Variables#subscriptions)
+* [Raids](Variables#raids)
+* [Hype Trains](Variables#hype-trains)
 ### [About](About)
