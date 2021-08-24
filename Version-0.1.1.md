@@ -37,7 +37,7 @@ If you are using OBS Raw through C#, you will be given back the JSON as a string
 
 ### Variable Replacement
 
-You can also use variables in OBS Raw.  TO use variables, just add the variable inbetween quotes for your json property
+You can also use variables in OBS Raw.  To use variables, just add the variable inbetween quotes for your json property
 
 Example:
 ```json
