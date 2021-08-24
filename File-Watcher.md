@@ -16,6 +16,6 @@ If `As JSON` is not ticked, it will add the following variables:
 
 Variable | Description
 ---------|------------
-`%lineCount% | The number of lines in the file
+`%lineCount%` | The number of lines in the file
 `%line#%` | The line of the file, replace # with the line number you want
 `%lineEscaped#%` | The line of the file URL encoded, replace # with the line number you want
