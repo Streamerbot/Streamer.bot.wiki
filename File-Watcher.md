@@ -20,6 +20,6 @@ Variable | Description
 `%line#%` | The line of the file, replace # with the line number you want
 `%lineEscaped#%` | The line of the file URL encoded, replace # with the line number you want
 
-Sample screenshot
+### Sample screenshot
 
 ![image](https://user-images.githubusercontent.com/3193453/130543487-37f328d3-55b9-4dab-8f53-c46fde0ff967.png)
