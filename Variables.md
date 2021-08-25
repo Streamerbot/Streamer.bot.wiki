@@ -87,6 +87,20 @@ Variable | Description
 
 ***
 
+## Channel Reward Redemption
+
+Variable | Description
+---------|------------
+`redemptionId` | Twitch's internal ID for the redemption (used to refund reward)
+`rewardId` | Twitch's internal ID of the reward
+`rewardName` | Name of the reward
+`counter` | How many times the reward has been redeemed
+`userCounter` | How many times the user has redeemed the reward
+`rawInput` | The text a user entered if input was required
+`rawInputEscaped` | The text a user entered but escaped
+
+***
+
 ## Subscriptions
 
 Variable | Description
