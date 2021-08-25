@@ -30,6 +30,7 @@ Visit [Streamer.bot 0.61](Version-0.61), [Streamer.bot 0.62](Version-0.62), [Str
 * Creating a new timer did not have the repeat option checked, as it says in the description
 * Founder badge was not being associated to a user as being subscribed
 * Add `%isSubscribed%`, `%isModerator%`, `%isVip%` to action arguments
+* Add a new sub-action `Clear Action Queue` to clear a blocking queue
 * Misc fixes/cleanup
 
 Join the [Discord](https://discord.gg/zuXpPpgD5K) if you have any questions, would like to share what you've created, or or would like to lend a hand!
