@@ -1,4 +1,6 @@
-# Welcome to Streamer.bot
+# The wiki for Streamer.bot has moved to https://wiki.streamer.bot/
+
+## Welcome to Streamer.bot
 
 This will serve as the temporary documentation location for Streamer.bot, find changelogs, and information here on all the various aspects of the application.
 
